@@ -25,7 +25,7 @@ Weekly log kept by the scheduled SEO agent. Newest run first.
 - schema.py: Lab Testing service now carries an OfferCatalog of every test and price, read directly from the page so it can't drift.
 - Internal links: 20 links from existing wording on 6 service pages to related articles (no wording changed), e.g. "Bone loss and osteoporosis risk" → estrogen & bone health; "support bile flow" → bile flow before mold detox; BPC-157 / Ipamorelin / GHK-Cu / Epithalon → their articles.
 
-### Waiting on draft branch `seo/2026-11-27` (not live)
+### Draft branch `seo/2026-11-27` (approved by Xenka and published 2026-12-03)
 1. Lab Testing page: new FAQ (5 questions) restating facts already on the page.
 2. GLP-1 page: new FAQ "How much does the GLP-1 program cost? Is it covered by insurance?"
 3. Menopause/BHRT page: new FAQ "How much does BHRT cost, and does insurance cover it?"
