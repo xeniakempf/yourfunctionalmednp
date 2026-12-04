@@ -80,6 +80,9 @@
 /functional-medicine-blog/categories/skin-hair                 /functional-medicine-blog#topic-functional-medicine  301
 /functional-medicine-blog/categories/skin-health               /functional-medicine-blog#topic-functional-medicine  301
 /functional-medicine-blog/categories/pans-pandas               /functional-medicine-blog#topic-functional-medicine  301
+/functional-medicine-blog/tags/*                               /functional-medicine-blog                            301
+/functional-medicine-blog/hashtags/*                           /functional-medicine-blog                            301
+/functional-medicine-blog/page/*                               /functional-medicine-blog                            301
 /functional-medicine-blog/*                                    /functional-medicine-blog                            301
 /blog                                                          /functional-medicine-blog                            301
 /post                                                          /functional-medicine-blog                            301
