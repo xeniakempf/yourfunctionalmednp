@@ -28,6 +28,12 @@ Weekly log kept by the scheduled SEO agent. Newest run first.
 3. Mold Detox FAQ: "How much does mold detox treatment cost?"
 4. Integrative Primary Care FAQ: "How much does the membership cost, and what's included?"
 All four restate prices and payment terms already shown on the same page (or the membership page); FAQ schema updates automatically.
+5. Redirect fix (safe, held here to avoid a second deploy this run): old Wix blog addresses /functional-medicine-blog/tags/*, /hashtags/*, /page/* now redirect to the blog. The existing /functional-medicine-blog/* catch-all never fires on Netlify; /functional-medicine-blog/tags/functional-medicine-austin is still in search results and was a live 404.
+
+### Follow-up (same day): why the site doesn't show up for its own name
+- The quick search index used in the weekly check is thin/stale. A deeper search for "Xenia Kempf" FNP Austin does return yourfunctionalmednp.com (home page and two old Wix addresses), so the site is indexed; it just ranks below directories.
+- Name/address mismatch: Yelp and Yahoo Local list the practice as "Balanced by Xenia" at 3807 E 51st St, while the site says Your Functional Health at 6850 Austin Center Blvd. Mixed names and addresses weaken name searches; the listings need updating by Xenka.
+- The new site went live on Netlify in mid-October 2026 (replacing Wix), so Google is still re-learning the addresses.
 
 ### Search check (US web search, 2026-12-04)
 | Query | yourfunctionalmednp.com? | Who shows instead |
