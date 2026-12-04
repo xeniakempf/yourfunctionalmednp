@@ -2,6 +2,49 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2026-12-04
+
+### Technical audit
+- Build clean; no drift between src/ and site/. 82 URLs in sitemap.xml, all 200 live. All old Wix redirects resolve to 200. Live robots.txt and llms.txt match the build. Homepage is indexable (robots meta index,follow; no X-Robots-Tag; apex 301s to www).
+- Titles/descriptions: none missing, duplicated or out of range. JSON-LD parses on every page; one H1 per page; no missing alt attributes; no broken internal links or missing images.
+- Last week's approved draft (lab-testing FAQ, GLP-1 and BHRT cost FAQs, lighter images) is live; largest image now ~300 KB. No page-speed red flags.
+- External links: **the Store's "Walking Pad with Incline" Amazon link (amzn.to/4s4O6GO) now lands on an Amazon 404 page** - the product listing appears to be gone. Needs a new product/affiliate link from Xenka (not changed). Others: only bot-blocking sites (403: drcrista.com, mira-fertility affiliate link, ewg.org, ifm.org, texas2036.org, ciceroinstitute.org) - likely fine in a browser.
+- Internal linking: 14 articles were linked only from the blog index (e.g. anxiety & depression, ADHD, BHRT safety, BHRT in women, perimenopause in your 30s, carb cravings).
+
+### AI visibility
+- llms.txt and schema still match every service, price and app.
+- FAQ gaps: four service pages with published prices have no plain "what does it cost / is it covered by insurance" answer: Functional Medicine, Integrative Psychiatry, Mold Detox, and Integrative Primary Care (membership price only in the pricing table). Drafted (see below).
+- Still open from last week: Peptide Therapy has no prices anywhere; needs Xenka's input.
+
+### Published to main (safe fixes)
+- 7 internal links from existing wording (no wording changed) to under-linked articles:
+  - Psychiatry: "Anxiety" -> anxiety & depression; "ADHD, without stimulants" -> ADHD article; "Shows inflammation linked to anxiety and depression" -> depression & neuroinflammation.
+  - Menopause/BHRT FAQ: "Bioidentical hormone replacement therapy" -> BHRT in women; "Some younger women with hormone imbalances" -> perimenopause in your 30s; "a safe and effective option" -> is BHRT safe.
+  - GLP-1: "Food cravings and constant hunger" -> carb-cravings article.
+
+### Draft branch `seo/2026-12-04` (waiting for approval)
+1. Functional Medicine FAQ: "How much does functional medicine cost? Does insurance cover it?"
+2. Integrative Psychiatry FAQ: "How much does integrative psychiatry cost? Is it covered by insurance?"
+3. Mold Detox FAQ: "How much does mold detox treatment cost?"
+4. Integrative Primary Care FAQ: "How much does the membership cost, and what's included?"
+All four restate prices and payment terms already shown on the same page (or the membership page); FAQ schema updates automatically.
+
+### Search check (US web search, 2026-12-04)
+| Query | yourfunctionalmednp.com? | Who shows instead |
+|---|---|---|
+| functional medicine Austin TX | No | Forum Health Austin, IFM directory, healthprofs, Wild Fig (lantern), Alive and Well, medcitynews "affordable labs" |
+| bioidentical hormone therapy Texas virtual | No | biote provider pages, myprivia practice pages, BodyLogicMD, Dr. Jennifer Walden |
+| direct primary care Texas monthly price virtual | No | News (Dallas News, KFF, Community Impact), freemarkethealthcareblog, DPC Frontier mapper |
+| integrative psychiatry Texas telehealth non-stimulant ADHD | No | Psychology Today listings, LifeStance |
+| mold toxicity doctor Texas virtual | No | Forum Health, MoldCo, goop, Zocdoc, Mayo Connect |
+| GLP-1 telehealth Texas semaglutide price per week | No | TrimRx (many pages), telehealthally, weightlossrankings, trytrimi, healthrx |
+| peptide therapy Austin TX | No | healingmaps.com (list + listings), formblends, conciergemdla |
+| menopause clinic Austin perimenopause BHRT no pellets | No | Austin Regional Clinic, Evexias, Midi, Forum Health Hormones by Design, mypeptidematch |
+| Your Functional Health Xenia Kempf | lantern.llc and findglocal listings only - not the website | - |
+| yourfunctionalmednp.com (the domain itself) | No | unrelated NP-education pages |
+
+Takeaways: same as last week - the website still does not appear in this search index even for its own domain or name, while third-party listings do. Technically the site is indexable, so this points to indexing/authority rather than an on-site problem. Most useful next steps (need Xenka): (a) check Google Search Console > Pages and Bing Webmaster Tools that the sitemap is submitted and pages are indexed, and request indexing of the home page; (b) claim/link listings that rank (healingmaps peptide list, lantern.llc, Psychology Today, Zocdoc, IFM practitioner directory) so each links to yourfunctionalmednp.com; (c) confirm which profiles to add to schema sameAs.
+
 ## 2026-11-27
 
 ### Technical audit
