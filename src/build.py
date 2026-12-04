@@ -137,6 +137,11 @@ OLD_TO_NEW = [
         ("weight-loss", "weight-metabolism"), ("diabetes", "weight-metabolism"),
         ("austin-functional-medicine", "functional-medicine"), ("direct-primary-care", "functional-medicine"),
         ("skin-hair", "functional-medicine"), ("skin-health", "functional-medicine"), ("pans-pandas", "functional-medicine")]],
+    # Old Wix blog tag/page/hashtag addresses. Listed explicitly because the catch-all below never fires
+    # (live 404 on 2026-12-04): its pattern also matches its own target, so Netlify skips it.
+    ("/functional-medicine-blog/tags/*", "/functional-medicine-blog"),
+    ("/functional-medicine-blog/hashtags/*", "/functional-medicine-blog"),
+    ("/functional-medicine-blog/page/*", "/functional-medicine-blog"),
     ("/functional-medicine-blog/*", "/functional-medicine-blog"), ("/blog", "/functional-medicine-blog"),
     ("/post", "/functional-medicine-blog"),
 ]
