@@ -2,6 +2,52 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2026-12-11
+
+### Technical audit
+- Build clean; no drift between src/ and site/. 82 URLs in sitemap.xml, all 200 live. Live robots.txt and llms.txt match the build; homepage indexable.
+- Titles/descriptions: none missing, duplicated or out of range (only /404, noindex). JSON-LD parses on every page; one H1 per page; no missing alt attributes, broken internal links or missing images; no images over 300 KB.
+- Redirects: every explicit old-Wix redirect resolves to 200. Confirmed the `/functional-medicine-blog/*` catch-all still never fires live (`/functional-medicine-blog/tags/functional-medicine-austin` and `/hashtags/*`, `/page/*` return 404), while other wildcards (`/profile/*`, `/pricing-plans/*`) work. The fix held on last week's draft branch is published this week (see below).
+- External links: still broken - Store "Walking Pad with Incline" (amzn.to/4s4O6GO lands on an Amazon 404); needs a new link from Xenka. Others are bot-blocking only (Fullscript, ewg.org, ifm.org return 403 to scripts; PubMed 203).
+- Internal linking: 18 articles were linked only from the blog index; 7 now get a link from a related service page (below). Still unlinked from service pages: LDN, homocysteine, estrogen dominance, gut & autoimmunity, gut & mental health, hair loss, Blue Zones, Flexner report, Alzheimer's/type 3 diabetes, two BHRT-benefits posts.
+
+### AI visibility
+- llms.txt and schema still match every service, price and app.
+- Plain-answer gaps found: no "Can I be seen by video outside Austin?" answer on Functional Medicine or Peptide Therapy; no "Who is a candidate?" FAQ on GLP-1 (the list exists on the page but not as a Q&A); no "Who can join?" FAQ on Primary Care. Drafted (see below).
+- Still open: Peptide Therapy has no prices; schema sameAs lists only LinkedIn and Healthgrades - her Zocdoc and Psychology Today profiles rank for her name but aren't linked (needs Xenka's OK to add).
+
+### Published to main (safe fixes)
+- Redirects: old Wix blog `/functional-medicine-blog/tags/*`, `/hashtags/*` and `/page/*` addresses now 301 to the blog (moved from the 2026-12-04 draft branch; that branch still carries it too, harmless on merge).
+- 7 internal links from existing wording (no wording changed):
+  - Functional Medicine: "Weight-loss resistance" -> weight-loss struggles & gut health; "Gut dysfunction and inflammation" (metabolic section) -> gut microbiome & weight.
+  - Primary Care: "Testosterone therapy" -> too much testosterone therapy in men.
+  - GLP-1: "keep doses low" -> fasting & GLP-1 micro-dosing.
+  - Lab Testing: "oxidative stress" (Organic Acids) -> what is oxidative stress; "oxidative stress" (DNA Core) -> SNP testing & oxidative stress.
+  - Menopause/BHRT FAQ: "nutrition" -> nutrition & women's hormones.
+
+### Draft branch `seo/2026-12-11` (waiting for approval)
+1. Functional Medicine FAQ: "Can I see you by video if I don't live in Austin?"
+2. GLP-1 FAQ: "Who is a good candidate for GLP-1 medication?" (restates the page's "Who it's for" list)
+3. Peptide Therapy FAQ: "Can I do peptide therapy by video, outside Austin?"
+4. Primary Care FAQ: "Who can join the membership?"
+All restate wording already on the same page or the home FAQ; FAQ schema updates automatically. Independent of the still-pending `seo/2026-12-04` draft (different questions, no overlap).
+
+### Search check (US web search, 2026-12-11)
+| Query | yourfunctionalmednp.com? | Who shows instead |
+|---|---|---|
+| functional medicine Austin TX | No | Forum Health Austin (4 pages), IFM directory, healthprofs, Wild Fig (lantern), Alive and Well, medcitynews sponsored "affordable labs" |
+| bioidentical hormone therapy Texas virtual menopause | No | biote provider pages, myprivia practices, BodyLogicMD, Midi, Forum Health, Dr. Jennifer Walden |
+| direct primary care Texas virtual membership price | No | DPC Frontier mapper (many listings), Community Impact, Dallas News, KFF |
+| integrative psychiatry Texas telehealth | No | Psychology Today listings (almost all results), Zocdoc |
+| mold toxicity doctor Texas | No | MoldCo, goop, Mayo Connect, Forum Health |
+| GLP-1 telehealth Texas semaglutide cost | No | TrimRx (~12 pages), telehealthally, trytrimi, weightlossrankings |
+| peptide therapy Austin TX clinic | No | healingmaps.com (list + 15 listings), formblends, seekpeptides, conciergemdla |
+| functional medicine labs GI-MAP DUTCH price Texas | No | Fullscript, Rupa Health, medcitynews/Houstonia sponsored "best value labs" |
+| "Your Functional Health" Austin Xenia Kempf | lantern.llc, mypeptidematch, Psychology Today, findglocal - not the website | - |
+| virtual functional medicine nurse practitioner Texas cash pay | Zocdoc profile (#1) - not the website | Zocdoc, IFM directory, Fullscript Connect |
+
+Takeaways: unchanged from the last two weeks - the website itself doesn't surface, while her listings (Zocdoc #1, Psychology Today, lantern, mypeptidematch) do. Directories own these queries. Highest-value actions still need Xenka: (a) Google Search Console / Bing Webmaster - confirm sitemap submitted and pages indexed; (b) make sure Zocdoc, Psychology Today, lantern.llc, mypeptidematch and healingmaps link to yourfunctionalmednp.com, and OK adding Zocdoc + Psychology Today to schema sameAs; (c) get listed on the healingmaps "best peptide clinics in Austin" page and DPC Frontier's mapper of direct primary care practices (dominates the DPC price query).
+
 ## 2026-12-04
 
 ### Technical audit
