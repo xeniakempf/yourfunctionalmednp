@@ -22,7 +22,7 @@ Testing testosterone (both **total and free** ) is an essential part of a compre
 
 - **Individualized treatment:** Knowing your baseline allows your clinician to tailor **bioidentical hormone therapy** safely and effectively.
 
-- **Monitoring safety and balance:** Too much testosterone can convert to estrogen or DHT, potentially worsening hair loss, acne, or fluid retention—making follow-up labs essential for optimal dosing.
+- **Monitoring safety and balance:** Too much testosterone can convert to estrogen or DHT, potentially worsening [hair loss](/post/main-causes-of-hair-loss), acne, or fluid retention—making follow-up labs essential for optimal dosing.
 
 ## The Benefits of Testosterone Therapy for Peri- and Post-Menopausal Women
 

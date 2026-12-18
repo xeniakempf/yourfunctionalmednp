@@ -28,7 +28,7 @@ The standard American diet, especially ultra-processed foods, may be contributin
 
 ## 2. Role of Gut Health and Dysbiosis in Anxiety and Depression
 
-There is a strong connection between gut health and mental health, often referred to as the **gut-brain axis** . A disrupted gut microbiome, known as **dysbiosis** , can contribute to both anxiety and depression. The gut produces a large amount of serotonin, a neurotransmitter crucial for mood regulation. When the gut microbiome is imbalanced, it can interfere with serotonin production and contribute to mood disorders.
+There is a strong connection between [gut health and mental health](/post/the-hidden-link-between-gut-health-and-mental-health), often referred to as the **gut-brain axis** . A disrupted gut microbiome, known as **dysbiosis** , can contribute to both anxiety and depression. The gut produces a large amount of serotonin, a neurotransmitter crucial for mood regulation. When the gut microbiome is imbalanced, it can interfere with serotonin production and contribute to mood disorders.
 
 - **Leaky Gut Syndrome** : A compromised gut lining can allow toxins and undigested food particles to enter the bloodstream, leading to inflammation and immune system activation, which can impact brain function and contribute to mental health issues.
 

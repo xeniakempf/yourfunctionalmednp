@@ -26,7 +26,7 @@ These vitamins play a central role in methylation and neurotransmitter synthesis
 
 - **Deficiency symptoms:** low mood, anxiety, irritability, brain fog, poor focus, fatigue.
 
-- **Clinical relevance:** Elevated homocysteine or MTHFR mutations can impair folate metabolism and are often seen in treatment-resistant depression and anxiety.
+- **Clinical relevance:** [Elevated homocysteine](/post/elevated-homocysteine-the-hidden-link-to-mental-health-disorders) or MTHFR mutations can impair folate metabolism and are often seen in treatment-resistant depression and anxiety.
 
 - **Example:** A patient with chronic fatigue and low motivation may have a low serum B12 or functional deficiency revealed by elevated methylmalonic acid (MMA).
 

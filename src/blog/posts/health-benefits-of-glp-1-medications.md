@@ -16,7 +16,7 @@ GLP-1 receptor activation has been shown to **reduce systemic inflammation** . T
 
 ## 2. Neuroprotective Effects
 
-GLP-1 receptors are expressed in the brain, where activation has shown promise in enhancing neurogenesis and reducing neuro-inflammation. Early studies suggest **benefits for neurodegenerative diseases like Alzheimer's and Parkinson’s.** Some researchers now refer to Alzheimer’s as “type 3 diabetes” due to insulin resistance in the brain—an area where GLP-1 analogs could offer therapeutic value.
+GLP-1 receptors are expressed in the brain, where activation has shown promise in enhancing neurogenesis and reducing neuro-inflammation. Early studies suggest **benefits for neurodegenerative diseases like Alzheimer's and Parkinson’s.** Some researchers now refer to [Alzheimer’s as “type 3 diabetes”](/post/alzheimer-s-as-type-3-diabetes) due to insulin resistance in the brain—an area where GLP-1 analogs could offer therapeutic value.
 
 ## 3. Cardiovascular Protection
 

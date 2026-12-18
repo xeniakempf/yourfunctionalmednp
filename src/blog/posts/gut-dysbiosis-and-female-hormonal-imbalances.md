@@ -68,7 +68,7 @@ For women in perimenopause and menopause, poor sleep is compounded by declining 
 
 ### Estrogen Metabolism & the Role of the Estrobolome
 
-Estrogen metabolism depends on gut and liver function, as estrogen must be properly processed and excreted. Dysbiosis can lead to excess **β-glucuronidase** , an enzyme that deconjugates estrogen in the gut, allowing it to be reabsorbed into circulation instead of eliminated. This contributes to **estrogen dominance** , increasing the risk of PCOS, metabolic syndrome, cardiovascular disease, and certain cancers.
+Estrogen metabolism depends on gut and liver function, as estrogen must be properly processed and excreted. Dysbiosis can lead to excess **β-glucuronidase** , an enzyme that deconjugates estrogen in the gut, allowing it to be reabsorbed into circulation instead of eliminated. This contributes to **[estrogen dominance](/post/understanding-estrogen-dominance-what-it-is-why-it-happens)** , increasing the risk of PCOS, metabolic syndrome, cardiovascular disease, and certain cancers.
 
 **Key gut bacteria producing β-glucuronidase include:**
 

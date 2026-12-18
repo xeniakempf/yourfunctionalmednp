@@ -58,7 +58,7 @@ And here’s the kicker: **standard lab tests often come back “normal”** dur
 
 ### The Role of Low-Dose Hormone Replacement Therapy (HRT)
 
-This is where **bioidentical, low-dose hormone replacement therapy** can be a game-changer.
+This is where **[bioidentical, low-dose hormone replacement therapy](/post/benefits-of-bhrt)** can be a game-changer.
 
 #### Benefits may include:
 

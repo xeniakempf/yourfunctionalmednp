@@ -12,7 +12,7 @@ Estrogen is a key hormone that helps maintain bone density. As women in Austin r
 
 **Systemic Estrogen: A Powerful Protector for Bones**
 
-Systemic estrogen therapy, often prescribed as bioidentical hormone replacement therapy (BHRT), has been shown to slow bone loss and reduce fracture risk in postmenopausal women. Unlike local estrogen treatments, systemic estrogen circulates throughout the body, providing comprehensive benefits for bone health.
+Systemic estrogen therapy, often prescribed as [bioidentical hormone replacement therapy (BHRT)](/post/the-benefits-of-bioidentical-hormone-replacement-therapy-bhrt), has been shown to slow bone loss and reduce fracture risk in postmenopausal women. Unlike local estrogen treatments, systemic estrogen circulates throughout the body, providing comprehensive benefits for bone health.
 
 Key benefits of systemic estrogen therapy include:
 

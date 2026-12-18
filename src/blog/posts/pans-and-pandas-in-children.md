@@ -56,7 +56,7 @@ A successful approach is based on a **3-pronged strategy** :
 
 - **Immune support supplements** : vitamin D, zinc, omega-3s, medicinal mushrooms (reishi, turkey tail), glutathione
 
-- **Low-dose naltrexone (LDN)** to regulate immune response
+- **[Low-dose naltrexone (LDN)](/post/the-benefits-of-low-dose-naltrexone)** to regulate immune response
 
 - Avoid environmental triggers: mold, heavy metals, food sensitivities (esp. gluten and dairy)
 

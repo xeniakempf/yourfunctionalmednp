@@ -46,7 +46,7 @@ It is recommended to test for specific nutrient deficiencies and use food-based 
 
 ## 4. Leaky Gut Syndrome
 
-Leaky gut syndrome, a condition where the intestinal lining becomes damaged and allows toxins, undigested food particles, and bacteria to leak into the bloodstream, is another major factor in brain fog. Leaky gut can contribute to systemic inflammation and trigger autoimmune responses that affect the brain. The connection between the gut and the brain is often referred to as the **gut-brain axis** , and when the gut is not functioning optimally, it can have a direct impact on mental clarity and cognitive performance.
+Leaky gut syndrome, a condition where the intestinal lining becomes damaged and allows toxins, undigested food particles, and bacteria to leak into the bloodstream, is another major factor in brain fog. Leaky gut can contribute to systemic inflammation and trigger [autoimmune responses](/post/the-hidden-link-between-gut-health-and-autoimmunity) that affect the brain. The connection between the gut and the brain is often referred to as the **gut-brain axis** , and when the gut is not functioning optimally, it can have a direct impact on mental clarity and cognitive performance.
 
 It is important to address gut health through:
 

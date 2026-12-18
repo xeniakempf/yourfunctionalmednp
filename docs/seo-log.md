@@ -2,6 +2,62 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2026-12-18
+
+### Technical audit
+- Build clean; no drift between src/ and site/. 82 URLs in sitemap.xml, all 200 live. Live robots.txt, llms.txt and sitemap.xml match the build. Every explicit old-Wix redirect ends in 200; the blog tag/hashtag/page redirects published last week now return 301.
+- Titles/descriptions: none missing, duplicated or out of range (only /404, noindex). JSON-LD parses on every page; one H1 per page; no missing alt attributes, broken internal links or missing images; no images over 300 KB.
+- External links: still broken - Store "Walking Pad with Incline" (Amazon 404, third week); needs a new link from Xenka. Others are bot-blocking only (Fullscript, ewg.org, ifm.org 403; PubMed 203).
+- Minor, not changed: headings jump from H2 to H4 on the service pages (and H1 to H3 in some posts). Low impact; it needs a styling change, not a text fix.
+- Internal linking: 11 articles were linked only from the blog index; 10 fixed below. Left: the Flexner report post (no natural wording to link from).
+
+### AI visibility
+- llms.txt and schema still match every service, price and app.
+- Gaps found: no single plain answer to "how much does a visit cost?" across services (home FAQ); no cost question in the Lab Testing FAQ; BHRT FAQ doesn't answer "can I do this by video?" or "do you use pellets?" although the page says both. Drafted (see below).
+- Still open: Peptide Therapy has no prices; schema sameAs lists only LinkedIn and Healthgrades (needs Xenka's OK to add Zocdoc, Psychology Today, Doximity, Austin Wellness Collaborative).
+
+### Published to main (safe fixes)
+10 internal links between articles, from existing wording (no wording changed):
+- Gut dysbiosis & hormones -> estrogen dominance; GLP-1 health benefits -> Alzheimer's as type 3 diabetes; brain fog -> gut health & autoimmunity; anxiety & depression -> gut health & mental health; nutritional diagnostics -> homocysteine; testosterone in women -> hair loss; PANS/PANDAS -> low dose naltrexone; estrogen & bone health -> BHRT in menopause and beyond; perimenopause in your 30s -> benefits of BHRT for women; epitalon -> Blue Zones Power 9.
+
+### Draft branch `seo/2026-12-18` (waiting for approval)
+1. Home FAQ: "How much does a visit cost?"
+2. Lab Testing FAQ: "How much do functional lab tests cost?"
+3. Menopause/BHRT FAQ: "Can I get BHRT by video anywhere in Texas?"
+4. Menopause/BHRT FAQ: "Do you use hormone pellets?"
+All restate facts already on the site; FAQ schema updates automatically.
+Also still waiting: `seo/2026-12-04` (4 cost/insurance answers) and `seo/2026-12-11` (4 "who can be seen / who is a candidate" answers). Those two touch neighbouring lines on Functional Medicine and Primary Care: keep both questions when merging, then rebuild.
+
+### Search check (US web search, 2026-12-18)
+**Correction to the 11-27, 12-04 and 12-11 logs:** this run used two search modes. The quick mode again showed no website results. The deeper mode, run on 5 patient topics plus the domain name, returned the website every time. Which mode earlier runs used wasn't recorded, so "the website doesn't surface" most likely reflected the search tool, not an indexing problem. Both modes are the assistant's search tool, not Google; only Search Console shows real Google positions. Use the deeper mode from now on.
+
+| Query (deeper mode) | yourfunctionalmednp.com? (order in results) | Who else shows |
+|---|---|---|
+| functional medicine Austin virtual nurse practitioner | Yes: home #3, Functional Medicine #5, old /gut-health #7, old /faq #8 | Aligned Modern Health, Interlinked Wellness, Wild Fig, Ruthie Harper MD |
+| menopause BHRT clinic Texas virtual no pellets | Yes: Menopause/BHRT #1, old /hormone-balancing page #8 | Veva MD, Empowered Women's Telehealth, Holos, findmyhrt, Hormones by Design |
+| virtual direct primary care Texas membership price labs included | Yes: Primary Care #4, Virtual Care Texas #9 | DirectMD, Elam Health, Empathy Primary Care, Arthur Direct Care, Sigla Wellness |
+| integrative psychiatry Austin Texas telehealth non-stimulant ADHD | Yes: Psychiatry #4 | Psychology Today, Telepsych Health, Copewell, Willow & Stone |
+| mold illness mycotoxin testing treatment Austin Texas virtual | Yes: mold recovery article #2, Mold Detox #3 | Forum Health (#1), Interlinked Wellness, Advanced Functional Medicine Austin |
+| yourfunctionalmednp.com functional medicine nurse practitioner Texas | Yes: 6 of 9 results | Doximity, Pinterest, Austin Wellness Collaborative |
+
+| Query (quick mode) | Website? | Who shows |
+|---|---|---|
+| functional medicine Austin TX | No | IFM directory, Forum Health, Wild Fig (lantern), Alive and Well |
+| bioidentical hormone therapy BHRT Texas virtual | No | biote, myprivia, Forum Health, BodyLogicMD |
+| direct primary care Texas virtual membership price | No | DPC Frontier mapper, Community Impact, Dallas News |
+| integrative psychiatry Texas telehealth nurse practitioner | No | Psychology Today, Zocdoc, LifeStance |
+| mold toxicity doctor Texas virtual | No | Forum Health, MoldCo, goop, Zocdoc |
+| GLP-1 telehealth Texas compounded semaglutide cost per week | No | TrimRx (most results), trytrimi, telehealthally |
+| peptide therapy Austin TX BPC-157 clinic | No | healingmaps, formblends, mypeptidematch |
+| how much does a functional medicine NP cost in Texas without insurance | No | Fullscript, scienceinsights, Parsley, Zocdoc |
+| Xenia Kempf FNP Your Functional Health Austin | Profiles only | Doximity, Zocdoc, IFM, lantern, mypeptidematch, Psychology Today, Vitals |
+
+Not yet checked in the deeper mode: GLP-1, peptides, labs, visit cost. Do these first next week.
+
+Takeaways:
+- The site is being found, strongest on menopause/BHRT without pellets and mold. Several results are still old Wix addresses (/gut-health, /faq, /contact-us, /services-functional-medicine, /hormone-balancing-in-functional-medicine); all redirect correctly, and search engines should swap them over time.
+- Directory profiles checked: Doximity, Austin Wellness Collaborative and mypeptidematch link to the website; Psychology Today has a website button (target not visible to us). Lantern has no website link or phone and files the practice under "Chiropractic"; mypeptidematch says "Telehealth Only" although in-person visits exist, and doesn't list peptide therapy. Worth Xenka correcting. Zocdoc shows no website link. IFM blocks automated reading.
+
 ## 2026-12-11
 
 ### Technical audit
