@@ -36,7 +36,7 @@ PAGES = [
      "desc": "Metabolic and integrative psychiatry for anxiety, depression and ADHD in Austin and by video across Texas. Lab-guided, root-cause care with medication only when needed."},    {"slug": "menopause-clinic-texas", "path": "/menopause-clinic-texas",
      "out": "menopause-clinic-texas.html", "name": "BHRT & Hormones Page",
      "title": "Menopause Clinic & BHRT in Austin, TX | Your Functional Health",
-     "desc": "Bioidentical hormone therapy for perimenopause and menopause, plus natural hormone balancing. Labs first, FDA-approved hormones, no pellets. In person in Austin or by video across Texas."},    {"slug": "glp1-weight-loss-texas", "path": "/glp1-weight-loss-texas",
+     "desc": "Bioidentical hormone therapy for perimenopause and menopause, plus natural hormone balancing. Labs first, FDA-approved hormones. In person in Austin or by video across Texas."},    {"slug": "glp1-weight-loss-texas", "path": "/glp1-weight-loss-texas",
      "out": "glp1-weight-loss-texas.html", "name": "GLP-1 Weight Loss Page",
      "title": "GLP-1 Weight Loss in Texas | Semaglutide & Tirzepatide | Your Functional Health",
      "desc": "Virtual GLP-1 weight loss across Texas with semaglutide or tirzepatide from $30/week, paired with nutrition, strength and metabolic care. $45 consult."},    {"slug": "peptide-therapy-austin", "path": "/peptide-therapy-austin",
