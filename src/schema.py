@@ -47,6 +47,10 @@ PROFILES_ORG = [
 PROFILES_XENIA = [
     "https://www.linkedin.com/in/xeniakempf/",
     "https://www.healthgrades.com/providers/xenia-kempf-1qflxy1562",
+    "https://www.doximity.com/pub/xenia-kempf-np",
+    "https://www.psychologytoday.com/us/psychiatrists/xenia-sai-kempf-austin-tx/1643811",
+    "https://www.zocdoc.com/doctor/xenia-kempf-fnp-np-582329",
+    "https://austinwellnesscollaborative.org/directory-listing/xenia-kempf/",
 ]
 
 
@@ -89,7 +93,7 @@ SERVICES = {
     "/menopause-clinic-texas": {
         "name": "Menopause Care and Bioidentical Hormone Replacement Therapy (BHRT)",
         "serviceType": "Bioidentical hormone replacement therapy",
-        "description": "Menopause and perimenopause care with FDA-approved bioidentical hormones (no pellets), "
+        "description": "Menopause and perimenopause care with FDA-approved bioidentical hormones, "
                        "lab testing before any prescription and regular monitoring.",
         "offers": [usd("New patient visit (30–45 min)", 250), usd("Follow-up visit (15–20 min)", 175)],
     },
