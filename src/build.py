@@ -3,7 +3,7 @@
   preview/  one self-contained HTML fragment per page for Claude artifact previews
 Run: python3 src/build.py
 """
-import base64, json, os, re, shutil, sys
+import base64, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "blog"))
 from render import build_posts
 import schema
@@ -380,6 +380,16 @@ def build():
         f"- {o['name']}" + (f" ({o['itemOffered']['description']})" if o["itemOffered"].get("description") else "") + ": " + (f"${o['price']}" if "price" in o else f"from ${o['priceSpecification']['minPrice']}") + "\n"
         for o in lab_cat["itemListElement"])
     post_lines = "".join(f"- [{q[1]}]({SITE_URL}/post/{q[0]})\n" for q in POSTS)
+    # Peptides offered, read from the peptide page so llms.txt stays in step with it
+    pep_html = open(os.path.join(SRC, "pages", "peptide-therapy-austin.html"), encoding="utf-8").read()
+    pep_sec = re.search(r'<section[^>]*id="peptides".*?</section>', pep_html, re.S)
+    pep_lines = ""
+    if pep_sec:
+        for grp, ul in re.findall(r'<h3>(.*?)</h3>\s*<ul>(.*?)</ul>', pep_sec.group(0), re.S):
+            items = [html.unescape(re.sub(r"<[^>]+>", "", li)).strip() for li in re.findall(r"<li>(.*?)</li>", ul, re.S)]
+            names = [i.split(":")[0].strip() for i in items]
+            pep_lines += f"- {html.unescape(grp)}: " + "; ".join(names) + "\n"
+    profile_lines = "".join(f"- {u}\n" for u in schema.PROFILES_XENIA + schema.PROFILES_ORG)
     with open(os.path.join(SITE, "llms.txt"), "w", encoding="utf-8") as f:
         f.write("# Your Functional Health\n\n"
                 "> Functional medicine practice in Austin, Texas, led by Xenia Kempf, MSN, APRN, FNP-C. In person in Austin "
@@ -398,6 +408,8 @@ def build():
                 "## Services\n\n" + svc_lines +
                 f"- [Virtual care across Texas]({SITE_URL}/virtual-care-texas): how video visits, local lab draws and local "
                 "pharmacies work for patients anywhere in Texas, from the Permian Basin to Southeast Texas.\n"
+                + (f"\n## Peptides offered\n\nChosen at a consult based on history and labs; injectable unless noted. "
+                   f"Details: {SITE_URL}/peptide-therapy-austin#peptides\n\n" + pep_lines if pep_lines else "") +
                 "\n## Functional lab test prices\n\n"
                 f"At-home kits ordered at {SITE_URL}/functional-medicine-lab-testing; \"test + interpretation\" includes a "
                 "virtual review with Xenia. HSA/FSA eligible; not covered by insurance.\n\n" + lab_lines +
@@ -408,6 +420,7 @@ def build():
                 f"- [Store: practitioner-grade supplements (Fullscript), Mira hormone tracking and non-toxic picks]({SITE_URL}/store)\n"
                 f"- [Blog]({SITE_URL}/functional-medicine-blog)\n"
                 f"- [Clinical reference apps for clinicians: BHRT Navigator and Antibiotic Guide]({SITE_URL}/clinicians)\n"
+                "\n## Profiles of Xenia Kempf and the practice elsewhere\n\n" + profile_lines +
                 "\n## Clinical reference apps (for licensed prescribers)\n\n"
                 f"- [BHRT Navigator]({SITE_URL}/bhrt-navigator): point-of-care hormone therapy reference app (protocols, candidacy screening, Rx cards, estradiol conversion charts, compounding calculator). $149/year; with the 184-page BHRT course, $599. App: https://bhrt.app\n"
                 f"- [Antibiotic Guide]({SITE_URL}/antibiotic-guide): empiric antibiotic reference for 100+ conditions by specialty, adult and pediatric weight-based dosing with ready-to-copy prescriptions. $24.99/year. App: https://abxguide.app\n"
