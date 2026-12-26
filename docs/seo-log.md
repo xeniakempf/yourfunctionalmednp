@@ -11,6 +11,7 @@ Weekly log kept by the scheduled SEO agent. Newest run first.
 - Internal linking: only the Flexner report post is still linked from the blog index alone (no natural wording to link from).
 - The 11 FAQ answers from the 12-04/12-11/12-18 drafts are live and in FAQ schema. The pellet FAQ draft was (rightly) not published after pellet mentions were removed site-wide.
 - **Inconsistency to report (not changed):** the post "Bioidentical Hormone Replacement Therapy (BHRT) in Women" still says testosterone "is commonly administered as a cream, sublingual troche, or pellet therapy" — the only pellet mention left on the site.
+  - Xenka, 2026-12-26: leave it. The blog is educational and pellets are one way testosterone can be given; she just doesn't offer them. Not an inconsistency, so don't flag it again.
 
 ### AI visibility
 - llms.txt and schema match every service, price and app. Two gaps in llms.txt: it didn't list which peptides are offered (the peptide page does, and patients search by peptide name, e.g. "BPC-157 Austin"), and it didn't list Xenia's directory profiles that were added to schema sameAs last week. Both fixed below.
