@@ -47,6 +47,7 @@ Takeaways:
 - Not showing: GLP-1 (owned by telehealth-only sellers and review sites), integrative psychiatry/ADHD, and lab-test pricing (the lab page has prices but ranks below guide sites).
 - **balancedbyxenia.com** ("Balanced by Xenia", Xenia Kempf, same Austin address, BHRT at $250/$175) ranks for the BHRT query but does not link to yourfunctionalmednp.com. If it is Xenka's own site, a link between the two sites (and adding it to schema sameAs) would help both; needs her decision.
 - Old /hormone-balancing-in-functional-medicine address still appears; it redirects correctly.
+- Follow-up 2026-12-26: Xenka confirmed balancedbyxenia.com is hers. Published to main: a link to it under the Menopause/BHRT pricing ("My hormone clinic also has its own site: Balanced by Xenia"), plus schema sameAs and llms.txt. The link back from balancedbyxenia.com is in a different repo, so it still needs adding there.
 
 ## 2026-12-18
 
