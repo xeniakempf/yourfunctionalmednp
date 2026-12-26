@@ -51,6 +51,7 @@ PROFILES_XENIA = [
     "https://www.psychologytoday.com/us/psychiatrists/xenia-sai-kempf-austin-tx/1643811",
     "https://www.zocdoc.com/doctor/xenia-kempf-fnp-np-582329",
     "https://austinwellnesscollaborative.org/directory-listing/xenia-kempf/",
+    "https://balancedbyxenia.com/",
 ]
 
 
