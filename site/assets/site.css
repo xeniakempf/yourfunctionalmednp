@@ -6,7 +6,7 @@
   --on-dark:#F4F3EE;
   /* service tile hues: each passes 4.5:1 with white text */
   --t-fm:#155863; --t-pc:#2F7178; --t-psy:#5B5785; --t-bhrt:#985A60;
-  --t-glp:#58744F; --t-pep:#3D6382; --t-mold:#80683A; --t-lab:#55534D;
+  --t-glp:#58744F; --t-pep:#3D6382; --t-mold:#80683A; --t-lab:#55534D; --t-uc:#8A5A3C;
   --serif:"Cormorant Garamond", Garamond, Georgia, serif;
   --sans:"Jost", "Futura", "Century Gothic", system-ui, sans-serif;
   --wrap:1280px; --radius:22px;
@@ -804,3 +804,13 @@ nav.main a,nav.main .drop-btn{white-space:nowrap}
 .hero-link{margin:.25rem 0 0; font-size:.98rem}
 .hero-link a{color:var(--teal-deep); text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
 .hero-link a:hover{color:var(--teal)}
+/* urgent care & refills */
+.visits .cond{display:flex; flex-direction:column}
+.visits .amount{color:var(--teal-deep); margin:.5rem 0 1rem; font-size:clamp(3rem,4.6vw,4rem)}
+.visits .amount small{color:var(--muted)}
+.visits .cond p{margin-bottom:1.5rem}
+.visits .btn{margin-top:auto; justify-content:center; padding:1rem 1.1rem; font-size:.92rem; letter-spacing:.03em}
+.refill-steps{margin:0}
+.refill-steps li{grid-template-columns:5rem minmax(0,1fr)}
+.refill-steps .n{font-size:1.15rem; letter-spacing:.02em; padding-top:.3rem}
+.how + .how{margin-top:1rem}

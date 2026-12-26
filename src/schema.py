@@ -84,6 +84,13 @@ SERVICES = {
         "offers": [usd("12-month membership (per month, billed annually at $1,908)", 159),
                    usd("6-month membership (per month, billed every 6 months at $1,074)", 179)],
     },
+    "/online-urgent-care-texas": {
+        "name": "Online Urgent Care and Prescription Refills", "serviceType": "Virtual urgent care",
+        "description": "Pay-per-visit video care for adults in Texas: sick visits, refills of stable non-controlled "
+                       "medications, med checks and first visits for new ongoing conditions. No membership needed.",
+        "offers": [usd("Sick visit", 59), usd("30-day medication refill (up to 3 times)", 39),
+                   usd("Primary care visit or med check (labs separate)", 99), usd("Quick follow-up (about 10 min)", 39)],
+    },
     "/functional-integrative-psychiatry-texas": {
         "name": "Integrative Psychiatry", "serviceType": "Metabolic and integrative psychiatry",
         "description": "Integrative and metabolic psychiatry for anxiety, depression and ADHD, combining medication "
