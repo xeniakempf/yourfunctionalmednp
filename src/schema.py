@@ -89,7 +89,8 @@ SERVICES = {
         "description": "Pay-per-visit video care for adults in Texas: sick visits, refills of stable non-controlled "
                        "medications, med checks and first visits for new ongoing conditions. No membership needed.",
         "offers": [usd("Sick visit", 59), usd("30-day medication refill (up to 3 times)", 39),
-                   usd("Primary care visit or med check (labs separate)", 99), usd("Quick follow-up (about 10 min)", 39)],
+                   usd("Primary care visit or med check (labs separate)", 99), usd("Dose check follow-up", 39),
+                   usd("Quarterly check-in", 59), usd("Annual visit (labs separate)", 99)],
     },
     "/functional-integrative-psychiatry-texas": {
         "name": "Integrative Psychiatry", "serviceType": "Metabolic and integrative psychiatry",

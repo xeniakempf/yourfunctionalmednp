@@ -809,7 +809,9 @@ nav.main a,nav.main .drop-btn{white-space:nowrap}
 .visits .amount{color:var(--teal-deep); margin:.5rem 0 1rem; font-size:clamp(3rem,4.6vw,4rem)}
 .visits .amount small{color:var(--muted)}
 .visits .cond p{margin-bottom:1.5rem}
-.visits .btn{margin-top:auto; justify-content:center; padding:1rem 1.1rem; font-size:.92rem; letter-spacing:.03em}
+.visits .cond p{flex:1}
+.visits .btn + .btn{margin-top:.6rem}
+.visits .btn{ justify-content:center; padding:1rem 1.1rem; font-size:.92rem; letter-spacing:.03em}
 .refill-steps{margin:0}
 .refill-steps li{grid-template-columns:5rem minmax(0,1fr)}
 .refill-steps .n{font-size:1.15rem; letter-spacing:.02em; padding-top:.3rem}
