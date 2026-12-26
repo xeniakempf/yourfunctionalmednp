@@ -822,3 +822,8 @@ nav.main a,nav.main .drop-btn{white-space:nowrap}
 .visits .fu li::before{content:""; position:absolute; left:0; top:1.45rem; width:6px; height:6px; border-radius:50%; background:var(--teal)}
 .visits .fu b{display:block; font:400 1.9rem/1.2 var(--serif); color:var(--teal-deep)}
 @media (max-width:560px){ .visits h3{min-height:0} }
+.lab-list li{padding:.8rem 0}
+.lab-list .name{font-size:1.3rem}
+.lab-list .name small{margin-top:.1rem}
+.tbd{opacity:.6}
+.price-card h3{font-size:clamp(2rem,3.4vw,2.6rem)}
