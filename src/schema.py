@@ -90,7 +90,8 @@ SERVICES = {
                        "medications, med checks and first visits for new ongoing conditions. No membership needed.",
         "offers": [usd("Sick visit", 59), usd("30-day medication refill (up to 3 times)", 39),
                    usd("Annual primary care visit, med check or first visit for a new ongoing condition (labs separate)", 99), usd("Dose check follow-up", 39),
-                   usd("Primary care follow-up between annual visits", 59)],
+                   usd("Primary care follow-up between annual visits", 59),
+                   usd("Annual lab package: CBC, CMP, lipids, A1c, TSH (plus $10 collection fee)", 42)],
     },
     "/functional-integrative-psychiatry-texas": {
         "name": "Integrative Psychiatry", "serviceType": "Metabolic and integrative psychiatry",
