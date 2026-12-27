@@ -1,11 +1,12 @@
 // contact-message.js — the "Send a message" form on the home page (/#contact)
 // Emails every message to Xenia (Resend), so a real one can't vanish into the Netlify Forms spam list.
-//   real-looking message  -> subject "Website message from <name>"
+//   real-looking message  -> subject "Website message from <name>", plus a phone push (ntfy)
 //   likely sales or spam  -> same email, subject starts with "[Likely sales or spam]"
 //   blatant bot junk      -> no email; the page saves it in Netlify Forms instead ({ store: true })
 // If this function fails, the page falls back to Netlify Forms (src/partials/script.js).
 //
-// Environment variable: RESEND_API_KEY (Netlify: Site configuration → Environment variables). Never put it in code.
+// Environment variables (Netlify: Site configuration → Environment variables; never in code):
+//   RESEND_API_KEY — required   ·   NTFY_TOPIC — private ntfy channel for the push; optional
 // Endpoint: POST /.netlify/functions/contact-message  { first, last, email, phone, message, website (honeypot) }
 
 const FROM = "Website messages <noreply@noreply.yourfunctional.health>";
@@ -67,6 +68,19 @@ export default async (req) => {
   } catch (e) {
     console.error("Contact email failed:", e.message);
     return json({ error: "send" }, 502);
+  }
+
+  // Phone push for real-looking messages only, with no names or message text
+  if (kind === "real" && process.env.NTFY_TOPIC) {
+    try {
+      const r = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}`, {
+        method: "POST",
+        headers: { Title: "New website message", Tags: "envelope" },
+        body: "Someone used the contact form. Check your email to read it and reply.",
+        signal: AbortSignal.timeout(6000),
+      });
+      if (!r.ok) console.error("ntfy answered", r.status);
+    } catch (e) { console.error("ntfy push failed:", e.message); }
   }
   return json({ ok: true });
 };
