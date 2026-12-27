@@ -35,6 +35,9 @@ PAGES = [
      "out": "online-urgent-care-texas.html", "name": "Urgent Care & Refills Page",
      "title": "Online Urgent Care & Prescription Refills in Texas | Your Functional Health",
      "desc": "Pay-per-visit online urgent care and prescription refills for adults anywhere in Texas. $59 sick visits, $39 refills. No membership or insurance needed."},
+    {"slug": "book", "path": "/book", "out": "book.html", "name": "Booking Page",
+     "title": "Book an Appointment | Your Functional Health",
+     "desc": "Book online with Xenia Kempf, FNP-C: free discovery calls, new patient visits, follow-ups, urgent care, refills, memberships and labs."},
     {"slug": "functional-integrative-psychiatry-texas", "path": "/functional-integrative-psychiatry-texas",
      "out": "functional-integrative-psychiatry-texas.html", "name": "Integrative Psychiatry Page",
      "title": "Integrative Psychiatry in Austin, TX | Your Functional Health",
@@ -101,7 +104,7 @@ OLD_TO_NEW = [
     ("/blog-posts-sitemap.xml", "/sitemap.xml"), ("/blog-categories-sitemap.xml", "/sitemap.xml"),
     ("/pricing-plans-sitemap.xml", "/sitemap.xml"), ("/pages-sitemap.xml", "/sitemap.xml"),
     # services hub, booking and pricing pages
-    ("/services-functional-medicine", "/#services"), ("/fees", "/#services"), ("/book-today", "/#services"),
+    ("/services-functional-medicine", "/#services"), ("/fees", "/#services"), ("/book-today", "/book"),
     ("/pricing-plans/*", "/#services"), ("/plan-customization", "/#services"), ("/wellness-coaching", "/#services"),
     # about, faq, contact
     ("/about-functional-medicine", "/#about"), ("/about", "/#about"), ("/profile/*", "/#about"),
