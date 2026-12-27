@@ -856,3 +856,6 @@ nav.main a,nav.main .drop-btn{white-space:nowrap}
 #same-day h2{margin-bottom:1.25rem}
 #same-day .fine{margin-top:1.75rem}
 .note-box .lo-cta{margin-top:1.75rem}
+.note-box .lo-head{align-items:center}
+.note-box h3{font-size:clamp(1.9rem,3vw,2.5rem)}
+.note-box h3 em{display:block; font-size:1.85em; line-height:1; white-space:nowrap}
