@@ -42,12 +42,14 @@ PAGE_PHOTO = {
     "/clinicians": "app-screens",
     "/bhrt-navigator": "app-screens-bhrt",
     "/antibiotic-guide": "app-screens-abx",
+    "/online-urgent-care-texas": "app-screens-labs",
     "/pp": "index", "/terms-of-use": "index", "/404": "index",
 }
 PAGE_LINE = {
     "/clinicians": "For NPs, PAs and prescribers",
     "/bhrt-navigator": "App + course for prescribers",
     "/antibiotic-guide": "For NPs, PAs and prescribers",
+    "/online-urgent-care-texas": "By video, anywhere in Texas",
     "/functional-medicine-blog": "By Xenia Kempf, FNP-C",
     "/resources": "Free downloads",
     "/store": "Recommended by Xenia Kempf, FNP-C",
@@ -101,6 +103,8 @@ def page_photo(page):
         return app_screens(("bhrt-app-candidacy.webp", "bhrt-app-rx-card.webp"), "_bhrt-app.png")
     if p == "app-screens-abx":
         return app_screens(("abx-app-peds-dosing.webp", "abx-app-home.webp"), "_abx-app.png")
+    if p == "app-screens-labs":
+        return app_screens(("lab-portal-summary.webp", "lab-portal-trends.webp"), "_lab-portal.png")
     if p == "index":
         return hero_from_js("index")
     if p:
