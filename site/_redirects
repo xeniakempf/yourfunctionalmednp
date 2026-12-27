@@ -20,7 +20,7 @@
 /pages-sitemap.xml                                             /sitemap.xml                                         301
 /services-functional-medicine                                  /#services                                           301
 /fees                                                          /#services                                           301
-/book-today                                                    /book                                                301
+/book-today                                                    /#services                                           301
 /pricing-plans/*                                               /#services                                           301
 /plan-customization                                            /#services                                           301
 /wellness-coaching                                             /#services                                           301

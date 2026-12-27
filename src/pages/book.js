@@ -1,4 +1,4 @@
-/* Booking page: the two tiles open one list at a time. /book#new and /book#returning open that list directly. */
+/* Booking page: the two tiles open one list at a time. /patient-visits-84tx#new and /patient-visits-84tx#returning open that list directly. */
 window.PAGE = { photos: {} };
 document.addEventListener("DOMContentLoaded", () => {
   const tiles = [...document.querySelectorAll(".bk-tile")];
