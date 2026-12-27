@@ -908,3 +908,32 @@ nav.main a,nav.main .drop-btn{white-space:nowrap}
 .bk-help a{color:var(--teal-deep)}
 @media (max-width:860px){ .bk-groups{columns:1} .bk-head,.bk-help{grid-template-columns:1fr} }
 @media (max-width:680px){ .bk-grid{grid-template-columns:1fr} #new-tile,#returning-tile{grid-area:auto} .bk-tile{min-height:170px} }
+/* lab analysis */
+.la-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,2vw,1.5rem)}
+.la-card{display:flex; flex-direction:column; padding:clamp(1.6rem,3vw,2.5rem); scroll-margin-top:110px}
+.la-card h3{font-size:clamp(1.9rem,3vw,2.5rem)}
+.la-card .amount{color:var(--teal-deep); margin:.25rem 0 1rem; font-size:clamp(3rem,4.6vw,4rem)}
+.la-card p b{font-weight:500; color:var(--ink)}
+.la-card>p:not(.eyebrow){font-size:1.05rem; margin-bottom:1.25rem}
+.la-card>.btn{margin-top:auto; justify-content:center; text-align:center}
+.la-ticks{list-style:none; margin:0 0 1.75rem; padding:0}
+.cond .la-ticks li,.la-card .la-ticks li{position:relative; padding:.6rem 0 .6rem 1.8rem; border-top:1px solid var(--line); font-size:1.02rem}
+.la-ticks li::before{content:""; position:absolute; left:2px; top:1.1rem; width:12px; height:6px; border-left:1.5px solid var(--teal); border-bottom:1.5px solid var(--teal); transform:rotate(-45deg)}
+.la-pick{border:0; margin:0 0 1.5rem; padding:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.5rem}
+.la-pick legend{padding:0; margin-bottom:.7rem; font-weight:500}
+.la-pick label{position:relative; cursor:pointer}
+.la-pick input{position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer}
+.la-pick span{display:block; text-align:center; padding:.6rem .1rem .65rem; border:1px solid var(--line); border-radius:12px; color:var(--muted); font-size:.95rem; transition:background .2s,color .2s}
+.la-pick b{display:block; font:400 1.7rem/1.1 var(--serif); color:var(--teal-deep)}
+.la-pick input:hover+span{border-color:var(--teal)}
+.la-pick input:checked+span{background:var(--teal-deep); border-color:var(--teal-deep); color:var(--on-dark)}
+.la-pick input:checked+span b{color:inherit}
+.la-pick input:focus-visible+span{outline:3px solid var(--teal); outline-offset:2px}
+.portal-list a{color:var(--teal-deep); white-space:nowrap}
+.portal-shots figure{margin:0}
+.portal-shots figure + figure{margin-top:2.5rem}
+.portal-shots figcaption{font:400 1.4rem/1.25 var(--serif); color:var(--teal-deep); margin-bottom:.75rem; text-align:center}
+@media (max-width:860px){ .la-grid{grid-template-columns:1fr} }
+@media (max-width:560px){ .portal-shots figure{flex:0 0 82%; scroll-snap-align:start} .portal-shots figure + figure{margin-top:0} .portal-shots figure img{width:100%} }
+.cond.la-card>.eyebrow{font-size:.8rem; color:var(--teal-ink); margin-bottom:.6rem}
+.cond.la-card>.la-ticks{margin-bottom:1.75rem}

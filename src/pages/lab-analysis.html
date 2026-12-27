@@ -1,0 +1,167 @@
+<!-- LAB ANALYSIS: people bring their own results. Two services, prices from Xenia (Dec 27 2026).
+     Booking links go in src/pages/lab-analysis.js (LINKS). Do not publish while any link is empty. -->
+<!-- HERO -->
+<section class="hero sub" aria-labelledby="hero-title">
+  <div class="ph"><canvas class="art" data-art="lake" aria-hidden="true"></canvas><img data-photo="hero" alt="" style="filter:saturate(.45) brightness(1.12) contrast(.85)"><div style="position:absolute; inset:0; background:rgba(231,238,236,.35)"></div></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Lab analysis &middot; Adults in Texas</p>
+    <h1 id="hero-title" style="max-width:15ch">Already have labs? Find out what they <em>mean</em></h1>
+    <p class="lede">Send me results you already have. You'll get my written analysis in a private online dashboard, with lifestyle and supplement recommendations made for you.</p>
+    <div class="btn-row actions">
+      <a class="btn btn-dark" href="#blood">Blood work: $59 <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-line" href="#functional">Functional labs: from $59</a>
+    </div>
+    <div class="stats">
+      <div><b>Any lab</b><span>Ordered by me or another provider</span></div>
+      <div><b>No appointment</b><span>Upload your results online</span></div>
+      <div><b>Plain English</b><span>Written by Xenia, FNP-C</span></div>
+      <div><b>From $59</b><span>One-time price</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO SERVICES -->
+<section class="pricing" id="prices" aria-labelledby="price-title">
+  <div class="wrap">
+    <div class="cond-head">
+      <div>
+        <p class="eyebrow">Choose your analysis</p>
+        <h2 id="price-title">Which labs do you <em>have?</em></h2>
+      </div>
+      <p class="lede">The price covers my analysis and recommendations. The tests themselves are separate.</p>
+    </div>
+    <div class="la-grid">
+      <div class="cond la-card" id="blood">
+        <p class="eyebrow">From Quest, Labcorp or your doctor</p>
+        <h3>Blood work analysis</h3>
+        <div class="amount">$59</div>
+        <p>For standard blood tests, such as cholesterol, blood sugar, thyroid, iron, vitamins and hormones.</p>
+        <ul class="la-ticks">
+          <li>Send up to 3 of your most recent results</li>
+          <li>See how your numbers are changing over time</li>
+          <li>A simple dashboard with my written analysis</li>
+          <li>Lifestyle and supplement recommendations</li>
+        </ul>
+        <a class="btn btn-dark" id="laBlood" href="#">Analyze my blood work: $59</a>
+      </div>
+      <form class="cond la-card" id="functional" aria-labelledby="fm-title">
+        <p class="eyebrow">GI-MAP, DUTCH, organic acids and more</p>
+        <h3 id="fm-title">Functional medicine lab analysis</h3>
+        <div class="amount" aria-hidden="true"><span id="laPrice">$59</span></div>
+        <p>For specialty tests, such as stool, urine hormones, mold toxins, food sensitivities and genetics.</p>
+        <ul class="la-ticks">
+          <li>A detailed dashboard with a section for each test</li>
+          <li>With 2 or more tests, I show how the results connect</li>
+          <li>Lifestyle and supplement recommendations</li>
+        </ul>
+        <fieldset class="la-pick">
+          <legend>How many tests do you have?</legend>
+          <label><input type="radio" name="tests" value="1" data-price="59" checked><span><b>1</b>$59</span></label>
+          <label><input type="radio" name="tests" value="2" data-price="79"><span><b>2</b>$79</span></label>
+          <label><input type="radio" name="tests" value="3" data-price="99"><span><b>3</b>$99</span></label>
+          <label><input type="radio" name="tests" value="4" data-price="119"><span><b>4</b>$119</span></label>
+          <label><input type="radio" name="tests" value="5" data-price="139"><span><b>5</b>$139</span></label>
+        </fieldset>
+        <a class="btn btn-dark" id="laFm" href="#" aria-live="polite">Get 1 test analyzed: $59</a>
+      </form>
+    </div>
+    <p class="note">This is a written review, not a visit, and it doesn't include prescriptions. The fee covers my time and expertise, so it isn't refundable.</p>
+  </div>
+</section>
+
+<!-- DASHBOARDS: screenshots of the real portal with fictional patients -->
+<section class="detail" id="dashboards" aria-labelledby="dash-title">
+  <div class="wrap portal-grid">
+    <div class="portal-copy">
+      <p class="eyebrow">What you'll get</p>
+      <h2 id="dash-title">Your results, <em>explained</em></h2>
+      <p>Both dashboards are private to you and work on your phone or computer.</p>
+      <ul class="portal-list">
+        <li><b>Blood work: simple</b>Each number next to its optimal range, with a trend line when you send more than one result. <a href="https://labs.yourfunctionalmednp.com/?demo=simple" target="_blank" rel="noopener">Open the sample</a></li>
+        <li><b>Functional labs: detailed</b>A section for each test, plus a &ldquo;whole picture&rdquo; page that ties them together. <a href="https://labs.yourfunctionalmednp.com/?demo" target="_blank" rel="noopener">Open the sample</a></li>
+        <li><b>Your recommendations</b>What to work on first: food, sleep, movement, stress and, if they'd help, over-the-counter supplements.</li>
+      </ul>
+      <p class="fine">Images and samples show fictional patients.</p>
+    </div>
+    <div class="portal-shots">
+      <figure><figcaption>Blood work</figcaption><img data-photo="labTrends" width="920" height="1994" loading="lazy" alt="Simple dashboard for a fictional patient: A1c, fasting glucose, LDL and TSH, each with a trend line moving into the optimal range."></figure>
+      <figure><figcaption>Functional labs</figcaption><img data-photo="labDetailed" width="920" height="1994" loading="lazy" alt="Detailed dashboard for a fictional patient: tabs for blood, urinary hormones, cortisol, stool, mold toxin and genetic tests, with a written summary of how the results connect."></figure>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="framework-head">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">From lab report to <em>plan</em></h2>
+      </div>
+    </div>
+    <ol class="steps refill-steps">
+      <li><span class="n">01</span><div><h3>Choose your analysis and pay</h3><p>Pick blood work or functional labs above.</p></div></li>
+      <li><span class="n">02</span><div><h3>Upload your results securely</h3><p>Send the full lab reports, and tell me about your symptoms, goals, medications, supplements and allergies. I need this to recommend supplements safely.</p></div></li>
+      <li><span class="n">03</span><div><h3>Open your dashboard</h3><p>I'll review everything myself and let you know when your analysis is ready.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- NEED LABS -->
+<section class="conditions" id="need-labs" aria-labelledby="need-title">
+  <div class="wrap">
+    <div class="cond-head">
+      <div>
+        <p class="eyebrow">Don't have labs yet?</p>
+        <h2 id="need-title">Order them <em>here</em></h2>
+      </div>
+    </div>
+    <div class="la-grid">
+      <div class="cond la-card">
+        <h3>I need blood work</h3>
+        <p>Book a $59 lab visit. We'll choose your labs together, and <b>my analysis is already included</b>, so you don't need to buy it here. Labs are paid separately.</p>
+        <a class="btn btn-line" href="/online-urgent-care-texas#labs">See lab prices</a>
+      </div>
+      <div class="cond la-card">
+        <h3>I need a functional test</h3>
+        <p>Order the test on its own and add this written analysis when your results are back. Prefer to talk it through? Choose <b>test + interpretation</b>, which includes a virtual review with me.</p>
+        <a class="btn btn-line" href="/functional-medicine-lab-testing">See functional tests</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title" style="background:var(--white)">
+  <div class="wrap faq-grid">
+    <div class="faq-intro">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faq-title">Lab analysis FAQ</h2>
+      <p>More answers about the practice are in the <a href="/#faq">general FAQ</a>.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Can you review labs another provider ordered?</summary><p>Yes. You can send results from any lab, whether I ordered them or someone else did. Upload the full report with your name, the date and the lab's reference ranges.</p></details>
+      <details><summary>How much does a lab analysis cost?</summary><p>Blood work analysis is $59 for up to 3 of your most recent results. Functional medicine lab analysis is $59 for 1 test, $79 for 2, $99 for 3, $119 for 4 and $139 for 5. The tests themselves are separate.</p></details>
+      <details><summary>What counts as one functional medicine lab?</summary><p>One report from one test. A GI-MAP is one, and a DUTCH hormone test is another, so sending both is 2 tests, or $79.</p></details>
+      <details><summary>Can I send blood work and functional labs together?</summary><p>Yes. They're separate analyses, so choose one of each.</p></details>
+      <details><summary>Do I have to buy supplements?</summary><p>No. Supplements are optional, and you can buy them anywhere. If you order through my online dispensary, I may earn a commission.</p></details>
+      <details><summary>Is this the same as an appointment?</summary><p>No. It's a one-time written review of the results and information you send. It doesn't include a call, a prescription or ongoing care, and it doesn't replace your own doctor. If you'd like to talk or start treatment, see <a href="/functional-medicine-austin">functional medicine visits</a>.</p></details>
+      <details><summary>What if something looks serious?</summary><p>I'll contact you and tell you what kind of care you need. Don't wait for this analysis if you feel unwell. In an emergency, call 911.</p></details>
+      <details><summary>Who can use this service?</summary><p>Adults 18 and older who live in Texas, sending their own results.</p></details>
+      <details><summary>Can I get a refund?</summary><p>No. The fee covers my time and expertise, so it isn't refundable. If a file is hard to read, I'll ask you for a clearer copy.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing" aria-labelledby="closing-title">
+  <div class="ph"><canvas class="art" data-art="mist" aria-hidden="true"></canvas><img data-photo="closing" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <h2 id="closing-title">Put your labs to <em>use</em>.</h2>
+    <p>You've done the tests. Now find out what to do next.</p>
+    <div class="btn-row">
+      <a class="btn btn-dark" href="#prices">Choose your analysis <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-line js-book" href="#" target="_blank" rel="noopener">Not sure? Book a free call</a>
+    </div>
+  </div>
+</section>

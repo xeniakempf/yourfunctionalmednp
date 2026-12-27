@@ -132,6 +132,15 @@ SERVICES = {
         "description": "At-home functional lab tests: gut, mycotoxins, environmental toxins, organic acids, "
                        "hormones, food sensitivities, methylation and genetics.",
     },
+    "/lab-analysis": {
+        "name": "Lab Results Analysis", "serviceType": "Lab results review",
+        "description": "Written analysis of lab results adults in Texas already have, from any lab or provider, in a private online "
+                       "dashboard with lifestyle and over-the-counter supplement recommendations. Tests are separate.",
+        "offers": [usd("Blood work analysis (up to 3 most recent results)", 59),
+                   usd("Functional medicine lab analysis, 1 test", 59), usd("Functional medicine lab analysis, 2 tests", 79),
+                   usd("Functional medicine lab analysis, 3 tests", 99), usd("Functional medicine lab analysis, 4 tests", 119),
+                   usd("Functional medicine lab analysis, 5 tests", 139)],
+    },
 }
 
 
