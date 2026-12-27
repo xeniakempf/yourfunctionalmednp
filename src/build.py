@@ -94,6 +94,7 @@ OLD_TO_NEW = [
     ("/menopause", "/menopause-clinic-texas"), ("/hormones", "/menopause-clinic-texas"),
     ("/glp1-weight-loss", "/glp1-weight-loss-texas"), ("/glp1", "/glp1-weight-loss-texas"),
     ("/mold-detox", "/mold-detox-in-texas"), ("/functional-medicine", "/functional-medicine-austin"),
+    ("/urgent-care", "/online-urgent-care-texas"), ("/refills", "/online-urgent-care-texas#refills"),
     ("/primary-care", "/integrative-primary-care"), ("/psychiatry", "/functional-integrative-psychiatry-texas"),
     ("/peptides", "/peptide-therapy-austin"), ("/labs", "/functional-medicine-lab-testing"),
     # Wix's sitemap files (search engines have these on record)

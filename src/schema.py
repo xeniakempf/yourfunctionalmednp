@@ -85,9 +85,9 @@ SERVICES = {
                    usd("6-month membership (per month, billed every 6 months at $1,074)", 179)],
     },
     "/online-urgent-care-texas": {
-        "name": "Online Urgent Care and Prescription Refills", "serviceType": "Virtual urgent care",
-        "description": "Pay-per-visit video care for adults in Texas: sick visits, refills of stable non-controlled "
-                       "medications, med checks and first visits for new ongoing conditions. No membership needed.",
+        "name": "Online Urgent Care and Prescription Refills in Texas", "serviceType": "Online urgent care (telehealth)",
+        "description": "Cash-pay online urgent care for adults anywhere in Texas, by video or phone with a nurse practitioner: sick visits, refills of stable non-controlled "
+                       "medications, med checks and first visits for new ongoing conditions. No insurance or membership needed.",
         "offers": [usd("Sick visit", 59), usd("30-day medication refill (up to 3 times)", 39),
                    usd("Annual primary care visit, med check or first visit for a new ongoing condition (labs separate)", 99), usd("Dose check follow-up", 39),
                    usd("Primary care follow-up between annual visits", 59),
