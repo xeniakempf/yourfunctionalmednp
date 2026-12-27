@@ -16,6 +16,4 @@ document.addEventListener("DOMContentLoaded", () => {
   }));
   const fromHash = () => { const id = location.hash.slice(1); if (id === "new" || id === "returning") show(id, true); };
   addEventListener("hashchange", fromHash); fromHash();
-  /* draft only: visits whose Practice Better link hasn't been added yet */
-  document.querySelectorAll("[data-need]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); a.textContent = "Link needed"; }));
 });

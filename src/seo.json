@@ -119,6 +119,12 @@
       "desc": "Empiric antibiotics for 100+ conditions, adult and pediatric, with weight-based dosing and ready-to-copy prescriptions. For prescribers. $24.99/year.",
       "og_title": "Antibiotic Guide: Empiric Antibiotics, Dosed for You",
       "og_desc": "Pick the condition, enter the weight, get the drug, dose and prescription. By Xenia Kempf, FNP-C."
+    },
+    "/book": {
+      "title": "Book an Appointment | Your Functional Health",
+      "desc": "Book online with Xenia Kempf, FNP-C. New patient visits, follow-ups, urgent care, refills, primary care membership and labs, in Austin or by video in Texas.",
+      "og_title": "Book Your Visit",
+      "og_desc": "New and returning patients: choose your visit and pick a time online."
     }
   },
   "posts": {
