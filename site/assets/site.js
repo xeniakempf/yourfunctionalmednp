@@ -108,7 +108,7 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches){
 }
 }
 
-/* ---- contact form (Netlify Forms) ---- */
+/* ---- contact form ---- */
 if (document.getElementById("contactForm")){
 const cf = document.getElementById("contactForm"), cfStatus = document.getElementById("cfStatus");
 cf.addEventListener("submit", async e => {
@@ -116,8 +116,15 @@ cf.addEventListener("submit", async e => {
   const say = (msg, err) => { cfStatus.textContent = msg; cfStatus.classList.toggle("err", !!err); cfStatus.hidden = false; };
   if (!deployed){ say("Preview only: messages will be delivered once the site is live on Netlify."); return; }
   try {
-    const r = await fetch("/", { method:"POST", headers:{ "Content-Type":"application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(cf)).toString() });
-    if (!r.ok) throw new Error(r.status);
+    /* straight to Xenia's inbox (netlify/functions/contact-message.js); Netlify Forms is the backup */
+    const f = Object.fromEntries(new FormData(cf));
+    const r = await fetch("/.netlify/functions/contact-message", { method:"POST", headers:{ "Content-Type":"application/json" },
+      body: JSON.stringify({ first: f.first_name, last: f.last_name, email: f.email, phone: f.phone, message: f.message, website: f["bot-field"] }) }).catch(() => null);
+    if (r && r.status === 400){ say((await r.json()).error, true); return; }
+    if (!r || !r.ok || (await r.json()).store){
+      const n = await fetch("/", { method:"POST", headers:{ "Content-Type":"application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(cf)).toString() });
+      if (!n.ok) throw new Error(n.status);
+    }
     cf.reset(); say("Thank you. Your message was sent, and I'll reply by email within one business day.");
   } catch { say("The message didn't send. Please try again, or email xenia@yourfunctionalmednp.com.", true); }
 });
