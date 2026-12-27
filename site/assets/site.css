@@ -937,3 +937,10 @@ nav.main a,nav.main .drop-btn{white-space:nowrap}
 @media (max-width:560px){ .portal-shots figure{flex:0 0 82%; scroll-snap-align:start} .portal-shots figure + figure{margin-top:0} .portal-shots figure img{width:100%} }
 .cond.la-card>.eyebrow{font-size:.8rem; color:var(--teal-ink); margin-bottom:.6rem}
 .cond.la-card>.la-ticks{margin-bottom:1.75rem}
+.la-ticks b{font-weight:500}
+.la-two{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem clamp(2rem,5vw,4rem); margin-top:2.25rem}
+.la-two>div{display:flex; flex-direction:column; align-items:flex-start}
+.la-two h4{width:100%; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.2rem 1rem; margin:0 0 .9rem; font:400 1.7rem/1.2 var(--serif); color:var(--teal-deep)}
+.la-two .la-ticks{width:100%; margin-bottom:1.5rem}
+.la-two .la-ticks li{position:relative; padding:.6rem 0 .6rem 1.8rem; border-top:1px solid var(--line)}
+@media (max-width:860px){ .la-two{grid-template-columns:1fr} }
