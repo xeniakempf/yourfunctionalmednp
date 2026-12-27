@@ -63,7 +63,7 @@
   </div>
 </section>
 
-<!-- SAME-DAY REQUEST: sends through the "contact" Netlify form, so Xenia's existing email alert covers it -->
+<!-- SAME-DAY REQUEST: sends to netlify/functions/same-day-request.js (email + phone push), not Netlify Forms -->
 <section class="contact" id="same-day" aria-labelledby="sd-title">
   <div class="wrap contact-grid">
     <div class="contact-intro">
@@ -73,13 +73,11 @@
       <div class="btn-row"><a class="btn btn-dark" id="sdText" href="sms:+17373365959?&amp;body=Hi%20Xenia%2C%20I%27d%20like%20a%20same-day%20visit.%20My%20name%20is%20">Text me <span class="arrow">&rarr;</span></a><span class="sd-num">737-336-5959</span></div>
       <p class="fine">Please don't include medical details in a text or in this form. We'll go over those at your visit. In an emergency, call 911.</p>
     </div>
-    <form class="cf" id="sameDayForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="contact">
-      <input type="hidden" name="message" id="sd-msg" value="Same-day visit request">
-      <p class="hp"><label for="sd-bot">Leave this empty</label><input id="sd-bot" name="bot-field" tabindex="-1" autocomplete="off"></p>
-      <div><label for="sd-first">First name</label><input id="sd-first" name="first_name" autocomplete="given-name" required></div>
-      <div><label for="sd-last">Last name</label><input id="sd-last" name="last_name" autocomplete="family-name" required></div>
-      <div><label for="sd-phone">Mobile number</label><input id="sd-phone" name="phone" type="tel" autocomplete="tel" required></div>
+    <form class="cf" id="sameDayForm">
+      <p class="hp"><label for="sd-bot">Leave this empty</label><input id="sd-bot" tabindex="-1" autocomplete="off"></p>
+      <div><label for="sd-first">First name</label><input id="sd-first" autocomplete="given-name" required></div>
+      <div><label for="sd-last">Last name</label><input id="sd-last" autocomplete="family-name" required></div>
+      <div><label for="sd-phone">Mobile number</label><input id="sd-phone" type="tel" autocomplete="tel" required></div>
       <div><label for="sd-type">Visit</label><select id="sd-type" required><option value="">Choose one</option><option>Sick visit, $59</option><option>30-day refill, $39</option><option>Lab visit, $59</option></select></div>
       <div class="full"><label for="sd-when">When are you free today?</label><input id="sd-when" placeholder="For example, after 6 pm" maxlength="120" required></div>
       <label class="full sd-ok"><input type="checkbox" id="sd-ok" required><span>It's OK to text me about this request. I'm 18 or older and will be in Texas for the visit.</span></label>
