@@ -59,6 +59,33 @@
       </div>
     </div>
     <p class="note">Already a <a href="/integrative-primary-care">primary care member</a>? Urgent care and refills are part of your membership. Message me through the patient portal instead of booking here.</p>
+    <p class="note"><b>Need to be seen today and nothing's open?</b> <a href="#same-day">Request a same-day visit</a>.</p>
+  </div>
+</section>
+
+<!-- SAME-DAY REQUEST: sends through the "contact" Netlify form, so Xenia's existing email alert covers it -->
+<section class="contact" id="same-day" aria-labelledby="sd-title">
+  <div class="wrap contact-grid">
+    <div class="contact-intro">
+      <p class="eyebrow">Same-day visits</p>
+      <h2 id="sd-title">No open time <em>today</em>?</h2>
+      <p>Tell me when you're free and I'll try to squeeze you in for a sick visit, refill or lab visit. I'll text you back, but I can't promise a same-day spot.</p>
+      <div class="btn-row"><a class="btn btn-dark" id="sdText" href="sms:+17373365959?&amp;body=Hi%20Xenia%2C%20I%27d%20like%20a%20same-day%20visit.%20My%20name%20is%20">Text me <span class="arrow">&rarr;</span></a><span class="sd-num">737-336-5959</span></div>
+      <p class="fine">Please don't include medical details in a text or in this form. We'll go over those at your visit. In an emergency, call 911.</p>
+    </div>
+    <form class="cf" id="sameDayForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <input type="hidden" name="message" id="sd-msg" value="Same-day visit request">
+      <p class="hp"><label for="sd-bot">Leave this empty</label><input id="sd-bot" name="bot-field" tabindex="-1" autocomplete="off"></p>
+      <div><label for="sd-first">First name</label><input id="sd-first" name="first_name" autocomplete="given-name" required></div>
+      <div><label for="sd-last">Last name</label><input id="sd-last" name="last_name" autocomplete="family-name" required></div>
+      <div><label for="sd-phone">Mobile number</label><input id="sd-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div><label for="sd-type">Visit</label><select id="sd-type" required><option value="">Choose one</option><option>Sick visit, $59</option><option>30-day refill, $39</option><option>Lab visit, $59</option></select></div>
+      <div class="full"><label for="sd-when">When are you free today?</label><input id="sd-when" placeholder="For example, after 6 pm" maxlength="120" required></div>
+      <label class="full sd-ok"><input type="checkbox" id="sd-ok" required><span>It's OK to text me about this request. I'm 18 or older and will be in Texas for the visit.</span></label>
+      <button class="btn btn-dark" type="submit">Request a same-day visit <span class="arrow">&rarr;</span></button>
+      <p class="status" id="sdStatus" role="status" hidden></p>
+    </form>
   </div>
 </section>
 
@@ -260,7 +287,7 @@
     </div>
     <div class="faq">
       <details><summary>Do I need insurance or a membership?</summary><p>No. You pay one flat price per visit: $59 for a sick visit, $39 for a 30-day refill or dose check, $59 for other primary care follow-ups, and $99 for an annual primary care visit or a first visit for a new ongoing condition. You can use HSA or FSA funds.</p></details>
-      <details><summary>How soon can I be seen?</summary><p>Sick visits, 30-day refills and lab visits are available the same day, as openings allow: evenings Monday through Friday, and daytime and evening on Saturday and Sunday. Annual primary care visits, dose checks and follow-ups are Monday through Friday.</p></details>
+      <details><summary>How soon can I be seen?</summary><p>Sick visits, 30-day refills and lab visits are available the same day, as openings allow: evenings Monday through Friday, and daytime and evening on Saturday and Sunday. If nothing is open, <a href="#same-day">send me a request</a> and I'll try to squeeze you in. Annual primary care visits, dose checks and follow-ups are Monday through Friday.</p></details>
       <details><summary>Can I get antibiotics online?</summary><p>Yes, when your symptoms point to a bacterial infection. If an antibiotic won't help, I'll tell you and we'll treat the symptoms.</p></details>
       <details><summary>Can you refill my antidepressant or anxiety medication?</summary><p>Yes, if it's already prescribed, isn't a controlled substance and you're stable on your current dose. A 30-day refill is $39, up to 3 times. After that, a $99 med check with labs can cover up to 12 months of refills.</p></details>
       <details><summary>Can you start me on an antidepressant for the first time?</summary><p>Yes, if it's a good fit for you. It starts with a $99 primary care visit plus labs, then a $39 dose check a few weeks later. If you've tried several medications or have a more complex history, <a href="/functional-integrative-psychiatry-texas">integrative psychiatry</a> is a better place to start.</p></details>

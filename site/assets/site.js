@@ -123,6 +123,22 @@ cf.addEventListener("submit", async e => {
 });
 }
 
+/* ---- same-day visit request (urgent care page; same Netlify form as the contact form) ---- */
+if (document.getElementById("sameDayForm")){
+const sd = document.getElementById("sameDayForm"), sdStatus = document.getElementById("sdStatus"), sdVal = id => document.getElementById(id).value.trim();
+sd.addEventListener("submit", async e => {
+  e.preventDefault();
+  const say = (msg, err) => { sdStatus.textContent = msg; sdStatus.classList.toggle("err", !!err); sdStatus.hidden = false; };
+  document.getElementById("sd-msg").value = `SAME-DAY REQUEST: ${sdVal("sd-type")}. Free: ${sdVal("sd-when")}. OK to text: yes.`;
+  if (!deployed){ say("Preview only: requests will be delivered once the page is live."); return; }
+  try {
+    const r = await fetch("/", { method:"POST", headers:{ "Content-Type":"application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(sd)).toString() });
+    if (!r.ok) throw new Error(r.status);
+    sd.reset(); say("Got it. I'll text you back as soon as I can. If you get worse, don't wait: get in-person care or call 911.");
+  } catch { say("Your request didn't send. Please text me at 737-336-5959.", true); }
+});
+}
+
 /* ---- header, menu, services dropdown ---- */
 const header = document.getElementById("header");
 const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 40);
