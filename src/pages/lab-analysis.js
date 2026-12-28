@@ -1,7 +1,7 @@
-/* Lab Analysis page. Paste the Practice Better links here; the page must not go live while any is empty. */
+/* Lab Analysis page. Practice Better package links from Xenia, name and price checked Dec 27 2026. */
 const LINKS = {
-  blood: "",
-  1: "", 2: "", 3: "", 4: "", 5: ""   // functional medicine labs, by number of tests
+  blood: "https://yourfunctionalhealth.practicebetter.io/#/676b27ed8c3ca2f0337fe9ad/bookings?p=6b318541073e53ca25e39960&step=package",
+  1: "https://l.bttr.to/oedpJ", 2: "https://l.bttr.to/yLeHP", 3: "https://l.bttr.to/bT2Tm", 4: "https://l.bttr.to/Gaman", 5: "https://l.bttr.to/68Bhl"   // functional medicine labs, by number of tests
 };
 window.PAGE = {
   photos: {
