@@ -35,6 +35,10 @@ PAGES = [
      "out": "online-urgent-care-texas.html", "name": "Urgent Care & Refills Page",
      "title": "Online Urgent Care & Prescription Refills in Texas | Your Functional Health",
      "desc": "Pay-per-visit online urgent care and prescription refills for adults anywhere in Texas. $59 sick visits, $39 refills. No membership or insurance needed."},
+    {"slug": "uti-treatment-online-texas", "path": "/uti-treatment-online-texas", "out": "uti-treatment-online-texas.html", "name": "UTI Treatment Page",
+     "title": "Online UTI Treatment in Texas | $59 Visit", "desc": "UTI treatment by video or phone for adults anywhere in Texas. $59 visit, no insurance needed. Start treatment right away, with urine testing at Quest."},
+    {"slug": "sinus-infection-treatment-online-texas", "path": "/sinus-infection-treatment-online-texas", "out": "sinus-infection-treatment-online-texas.html", "name": "Sinus Infection Page",
+     "title": "Sinus Infection Treatment Online in Texas | $59 Visit", "desc": "Sinus infection? See a Texas nurse practitioner by video or phone for $59, no insurance needed. Antibiotics when you need them, a clear plan when you don't."},
     {"slug": "book", "path": "/book-appointment-practice-better", "out": "book-appointment-practice-better.html", "name": "Booking Page",  # unlisted: never link it from the site
      "title": "Book an Appointment | Your Functional Health", "noindex": True,
      "desc": "Book online with Xenia Kempf, FNP-C: free discovery calls, new patient visits, follow-ups, urgent care, refills, memberships and labs."},
