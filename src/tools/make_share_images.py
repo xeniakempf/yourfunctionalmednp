@@ -44,6 +44,8 @@ PAGE_PHOTO = {
     "/antibiotic-guide": "app-screens-abx",
     "/online-urgent-care-texas": "app-screens-labs",
     "/lab-analysis": "app-screens-analysis",
+    "/uti-treatment-online-texas": os.path.join(ASSETS, "xenia.jpg"),
+    "/sinus-infection-treatment-online-texas": os.path.join(ASSETS, "xenia.jpg"),
     "/pp": "index", "/terms-of-use": "index", "/404": "index",
 }
 PAGE_LINE = {
@@ -51,6 +53,8 @@ PAGE_LINE = {
     "/bhrt-navigator": "App + course for prescribers",
     "/antibiotic-guide": "For NPs, PAs and prescribers",
     "/online-urgent-care-texas": "By video, anywhere in Texas",
+    "/uti-treatment-online-texas": "By video or phone, anywhere in Texas",
+    "/sinus-infection-treatment-online-texas": "By video or phone, anywhere in Texas",
     "/lab-analysis": "Bring your own labs  ·  From $59",
     "/functional-medicine-blog": "By Xenia Kempf, FNP-C",
     "/resources": "Free downloads",

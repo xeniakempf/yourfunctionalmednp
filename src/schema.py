@@ -93,6 +93,18 @@ SERVICES = {
                    usd("Primary care follow-up between annual visits", 59),
                    usd("Annual lab package: CBC, CMP, lipids, A1c, TSH (plus $10 collection fee)", 51)],
     },
+    "/uti-treatment-online-texas": {
+        "name": "Online UTI Treatment in Texas", "serviceType": "Online urgent care (telehealth)",
+        "description": "Cash-pay UTI treatment for women and men 18 and older anywhere in Texas, by video or phone with a nurse practitioner. "
+                       "Treatment starts right away, with a urinalysis at Quest and an automatic culture if bacteria are found.",
+        "offers": [usd("UTI visit", 59), usd("Urinalysis (plus $10 collection fee)", 10), usd("Urine culture, only if bacteria are found", 25)],
+    },
+    "/sinus-infection-treatment-online-texas": {
+        "name": "Online Sinus Infection Treatment in Texas", "serviceType": "Online urgent care (telehealth)",
+        "description": "Cash-pay sinus infection treatment for adults anywhere in Texas, by video or phone with a nurse practitioner: "
+                       "antibiotics when needed, and an over-the-counter plan when it is viral.",
+        "offers": [usd("Sinus infection visit", 59)],
+    },
     "/functional-integrative-psychiatry-texas": {
         "name": "Integrative Psychiatry", "serviceType": "Metabolic and integrative psychiatry",
         "description": "Integrative and metabolic psychiatry for anxiety, depression and ADHD, combining medication "

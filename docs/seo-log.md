@@ -2,6 +2,13 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2027-01-01 (new pages: UTI and sinus infection)
+
+- New pages /uti-treatment-online-texas and /sinus-infection-treatment-online-texas, built from Xenka's own treatment rules and reviewed by her in chat. Prices: visit $59, urinalysis $10 + $10 collection, culture $25.
+- Linked from the Online Urgent Care page; in schema, llms.txt and sitemap.
+- Sinus antibiotic timing (3 days and worsening, or 4 to 5 days) is her clinical rule. Don't change it.
+- Don't add more condition or city pages without her request.
+
 ## 2027-01-01 (follow-up: BHRT, direct primary care, urgent care)
 
 Approved by Xenka in chat and published to main, together with drafts `seo/2027-01-01` and `seo/2026-12-25`:
