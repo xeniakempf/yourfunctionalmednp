@@ -2,6 +2,13 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2027-01-01 (primary care membership)
+
+- The 6-month plan is replaced by a quarterly plan: $179/month, $537 every 3 months, no sign-up fee. Yearly stays $159/month, $1,908.
+- Second labs on the quarterly plan come after the 3rd quarterly payment (month 7). Hormone and GLP-1 visits count toward the monthly visits; medications and peptides are separate.
+- Updated on the primary care, Virtual Care Texas and booking pages, schema and llms.txt. Austin and Texas use different Practice Better links.
+- "No long-term contract" was removed on purpose: plans are prepaid and renew automatically. Don't add it back.
+
 ## 2027-01-01 (new pages: UTI and sinus infection)
 
 - New pages /uti-treatment-online-texas and /sinus-infection-treatment-online-texas, built from Xenka's own treatment rules and reviewed by her in chat. Prices: visit $59, urinalysis $10 + $10 collection, culture $25.

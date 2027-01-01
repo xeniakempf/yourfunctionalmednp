@@ -81,8 +81,8 @@ SERVICES = {
         "name": "Integrative Direct Primary Care", "serviceType": "Direct primary care membership",
         "description": "Membership primary care for adults in Texas: virtual primary and urgent care visits, "
                        "unlimited messaging and extensive lab testing twice a year.",
-        "offers": [usd("12-month membership (per month, billed annually at $1,908)", 159),
-                   usd("6-month membership (per month, billed every 6 months at $1,074)", 179)],
+        "offers": [usd("Yearly membership (per month, billed yearly at $1,908)", 159),
+                   usd("Quarterly membership (per month, billed every 3 months at $537)", 179)],
     },
     "/online-urgent-care-texas": {
         "name": "Online Urgent Care and Prescription Refills in Texas", "serviceType": "Online urgent care (telehealth)",
