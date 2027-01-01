@@ -68,7 +68,7 @@ Interested in comprehensive hormone testing? Get your test here: [https://www.yo
 
 ![Happy woman smiles at the beach with an ocean background](local:inline/benefits-of-bhrt-3.webp) {cap: BHRT is safe and effective}
 
-Menopause can feel overwhelming, but you don’t have to “just live with it.” BHRT offers a safe, effective, and natural way to restore balance, protect long-term health, and help you feel like yourself again.
+Menopause can feel overwhelming, but you don’t have to “just live with it.” [BHRT](/menopause-clinic-texas) offers a safe, effective, and natural way to restore balance, protect long-term health, and help you feel like yourself again.
 
 If you’ve been worried about hormones and cancer, know this: **when prescribed thoughtfully and monitored carefully, bioidentical hormones are one of the safest and most effective tools we have for supporting women through midlife and beyond.**
 

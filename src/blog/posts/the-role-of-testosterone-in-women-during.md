@@ -68,6 +68,6 @@ Testosterone is not optional—it’s essential. For women in **perimenopause an
 
 ### If you’re in Texas and wondering whether testosterone therapy might be right for you…
 
-You can schedule a **virtual consultation** with Xenia at *Your Functional Health* to review your hormone levels, symptoms, and options for personalized bioidentical hormone replacement therapy. Xenia is trained in hormone therapy by the Institute for Functional Medicine, and by [Dr. Rachel Rubin](https://www.rachelrubinmd.com/), renowned urologist and sexual medicine expert.
+You can schedule a **virtual consultation** with Xenia at *Your Functional Health* to review your hormone levels, symptoms, and options for personalized [bioidentical hormone replacement therapy](/menopause-clinic-texas). Xenia is trained in hormone therapy by the Institute for Functional Medicine, and by [Dr. Rachel Rubin](https://www.rachelrubinmd.com/), renowned urologist and sexual medicine expert.
 
 👉 [Book Your Consultation Here](https://yourfunctionalhealth.practicebetter.io/#/676b27ed8c3ca2f0337fe9ad/bookings?s=6864aea0d152670bfdede57c&step=date)

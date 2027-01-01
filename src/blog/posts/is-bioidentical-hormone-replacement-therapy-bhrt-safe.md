@@ -78,7 +78,7 @@ But with **proper screening, individualized dosing, and careful monitoring** , t
 
 *Bioidentical Hormone Replacement Therapy offers women a safe, effective, and well-tolerated option to manage menopause symptoms, support bone and joint health, improve mood and sleep, and enhance overall quality of life.*
 
-By using **hormones that are identical to your body’s own** , and by **personalizing therapy to you** , BHRT provides a modern, thoughtful approach to hormone care with a strong safety profile.
+By using **hormones that are identical to your body’s own** , and by **personalizing therapy to you** , [BHRT](/menopause-clinic-texas) provides a modern, thoughtful approach to hormone care with a strong safety profile.
 
 If you’re considering BHRT and you live in Austin, Dallas, Houston, San Antonio, or anywhere in the state of Texas, let’s talk about whether it’s right for you. Together we can design a plan that supports your health naturally and safely. Book your hormone appointment here.
 

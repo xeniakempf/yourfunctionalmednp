@@ -4,6 +4,7 @@ Shown as buttons at the end of the article; in-text booking links go to the prim
 SERVICES = {
     "FM":   ("Functional medicine", "/functional-medicine-austin"),
     "PC":   ("Integrative primary care", "/integrative-primary-care"),
+    "UC":   ("Online urgent care", "/online-urgent-care-texas"),
     "PSY":  ("Integrative psychiatry", "/functional-integrative-psychiatry-texas"),
     "BHRT": ("BHRT & hormones", "/menopause-clinic-texas"),
     "GLP":  ("GLP-1 weight loss", "/glp1-weight-loss-texas"),
@@ -13,7 +14,7 @@ SERVICES = {
 }
 
 POST_SERVICES = {
-    "why-direct-primary-care-is-the-answer": ["PC"],
+    "why-direct-primary-care-is-the-answer": ["PC", "UC"],
     "why-sex-can-become-painful-in-perimenopause-the-overlooked-vulvar-vestibule": ["BHRT"],
     "why-progesterone-declines-first-in-perimenopause-and-how-that-impacts-your-body": ["BHRT", "LAB"],
     "understanding-the-functional-medicine-approach": ["FM", "PC"],
@@ -36,7 +37,7 @@ POST_SERVICES = {
     "the-benefits-of-bifidobacteria-your-gut-s-secret-ally-for-immune-health-and-beyond": ["FM", "LAB"],
     "is-bioidentical-hormone-replacement-therapy-bhrt-safe": ["BHRT"],
     "what-is-methylation": ["FM", "LAB"],
-    "virtual-functional-medicine-in-texas": ["FM", "PC"],
+    "virtual-functional-medicine-in-texas": ["FM", "PC", "UC"],
     "ipamorelin-a-safe-and-effective-peptide-for-anti-aging-muscle-support-and-metabolic-health": ["PEP"],
     "pans-and-pandas-in-children": ["FM"],
     "health-benefits-of-glp-1-more-than-just-weight-loss": ["GLP"],

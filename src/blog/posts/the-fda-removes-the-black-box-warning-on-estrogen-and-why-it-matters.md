@@ -24,7 +24,7 @@ The removal is based on **newer, better-quality evidence** showing that hormone 
 
 Key research has clarified that the original alarm created by the WHI was **misinterpreted** , especially for younger women or those early in menopause. The risks highlighted in the original study were largely tied to **older formulations** , **older patients** , and **non-personalized dosing strategies** .
 
-This updated guidance reflects what many menopause experts and medical societies (including NAMS and ACOG) have emphasized for years: **Hormone therapy is one of the most effective treatments for menopause symptoms and, for many women, the benefits outweigh the risks.**
+This updated guidance reflects what many menopause experts and medical societies (including NAMS and ACOG) have emphasized for years: **[Hormone therapy](/menopause-clinic-texas) is one of the most effective treatments for menopause symptoms and, for many women, the benefits outweigh the risks.**
 
 ## What Has Actually Changed?
 

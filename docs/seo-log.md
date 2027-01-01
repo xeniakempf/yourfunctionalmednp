@@ -2,6 +2,15 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2027-01-01 (follow-up: BHRT, direct primary care, urgent care)
+
+Approved by Xenka in chat and published to main, together with drafts `seo/2027-01-01` and `seo/2026-12-25`:
+- BHRT: headline, Google title and description now target online BHRT across Texas; 2 FAQs (how to start online, hormones and forms).
+- Primary care: headline says direct primary care; new Google description; 2 FAQs (uninsured/self-employed, join vs. pay per visit).
+- Links: 5 articles to the BHRT page, 1 to primary care; Online Urgent Care button on 2 articles.
+- The urgent care blog outline is still an outline, not a post.
+- Xenka confirmed Online Urgent Care and Lab Analysis are indexed in Google Search Console; no need to request indexing.
+
 ## 2027-01-01
 
 ### Technical audit

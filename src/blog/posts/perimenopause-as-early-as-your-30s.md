@@ -120,7 +120,7 @@ With the right testing, the right support, and **gentle hormone therapy** , you 
 
 #### Ready to Get Your Hormones Back on Your Side?
 
-If you're curious about whether your symptoms are rooted in perimenopause, or if **low-dose bioidentical hormone therapy** might be right for you, let’s connect. I'm here to help you feel strong, vibrant, and hormonally supported — at every stage of life. Serving Austin, San Antonio, Dallas, Houston, and the entire State of Texas.
+If you're curious about whether your symptoms are rooted in perimenopause, or if **[low-dose bioidentical hormone therapy](/menopause-clinic-texas)** might be right for you, let’s connect. I'm here to help you feel strong, vibrant, and hormonally supported — at every stage of life. Serving Austin, San Antonio, Dallas, Houston, and the entire State of Texas.
 
 ***Your Functional Med NP,***
 

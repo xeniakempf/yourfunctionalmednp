@@ -58,7 +58,7 @@ This kind of access is not a luxury. For people managing chronic conditions like
 
 ### 4. Transparent, Predictable Pricing
 
-In traditional healthcare, you rarely know what something is going to cost until the bill arrives weeks later. In Direct Primary Care, your monthly membership covers your primary care visits. Many DPC practices also offer deeply discounted rates on labs and generic medications — negotiated at wholesale prices and passed directly to members.
+In traditional healthcare, you rarely know what something is going to cost until the bill arrives weeks later. In [Direct Primary Care](/integrative-primary-care), your monthly membership covers your primary care visits. Many DPC practices also offer deeply discounted rates on labs and generic medications — negotiated at wholesale prices and passed directly to members.
 
 A lipid panel that might cost $200 through a hospital lab often costs $10 to $15 through a DPC practice's wholesale lab network. Common generic medications that cost $40 to $80 at a retail pharmacy are often available for a few dollars per month. These savings add up significantly over the course of a year, especially for patients managing multiple conditions.
 
