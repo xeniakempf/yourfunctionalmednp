@@ -2,6 +2,55 @@
 
 Weekly log kept by the scheduled SEO agent. Newest run first.
 
+## 2027-01-01
+
+### Technical audit
+- Build clean; no drift between src/ and site/. 84 URLs in sitemap.xml (new: Online Urgent Care, Lab Analysis), all 200 live. Live robots.txt, llms.txt and sitemap.xml match the build. All explicit old-Wix redirects end in 200; blog tag/hashtag wildcards return 301.
+- Titles/descriptions: none missing, duplicated or out of range. JSON-LD parses on every page; one H1 per page; no missing alt attributes, missing images or broken internal links. The booking page is correctly noindex, out of the sitemap and not linked.
+- External links: only bot-blocking non-200s (Fullscript, ewg.org, ifm.org 403; PubMed 203).
+- New pages: Online Urgent Care (14 FAQs) and Lab Analysis (11 FAQs) are in schema with prices, in llms.txt, linked from every page's menu/footer and from related FAQs.
+- **Finding:** the Lab Analysis Google description promised "a personalized plan", while the page says an analysis "isn't a full protocol" and gives general lifestyle and supplement recommendations. Description corrected (below).
+
+### AI visibility
+- llms.txt and schema match every service, price and app, including both new services.
+- Gap: the Virtual Care Texas page (which ranks for DPC queries) doesn't answer "can I get urgent care or a refill without a membership?"; the ADHD-by-telehealth answer is split across two psychiatry FAQs. Drafted (below).
+- Still open: Peptide Therapy has no prices anywhere (perxpeptides ranks with a "2026 costs" article).
+
+### Published to main (safe fixes)
+Google descriptions in seo.json (titles unchanged), each restating the page:
+- Lab Analysis: "with a personalized plan" -> "with lifestyle and supplement advice" (matches the page).
+- GLP-1: adds "Semaglutide from $30/week" (competitors ranking for GLP-1 price queries show prices in their snippets).
+- Integrative Psychiatry: adds "non-stimulant ADHD care" and "by video across Texas" (site not showing for the telehealth ADHD query).
+- Lab Testing: adds "from $375", the test list and "Cash pay, HSA eligible" (site not showing for lab-price queries).
+
+### Draft branch `seo/2027-01-01` (waiting for approval)
+1. Integrative Psychiatry FAQ: "Can I get ADHD care by video anywhere in Texas?" (restates the stimulant and in-person/virtual FAQs)
+2. Virtual Care Texas FAQ: "Can I get urgent care or a refill without a membership?" (restates the Online Urgent Care prices; adds a link to the new page from a page that already ranks)
+3. Blog post outline (not a post): "Online urgent care in Texas without insurance: what it costs and how it works", in docs/drafts/, built only from the urgent care page's facts. Guide articles (ezcaredirect, copergrine, instacured) own these queries.
+Still waiting too: `seo/2026-12-25` (4 FAQs: peptides offered, mold tests, mold source, first psychiatry visit). No overlap with this draft.
+
+### Search check (US web search, deeper mode, 2027-01-01)
+| Query | yourfunctionalmednp.com? (order in results) | Who else shows |
+|---|---|---|
+| functional medicine Austin TX | Yes: Functional Medicine #8 | Forum Health, Dr. Shelly Sethi, Ruthie Harper, Resilient Health, Interlinked Wellness, Nourish Medicine |
+| bioidentical hormone therapy menopause virtual Texas | Yes: Menopause/BHRT #5; balancedbyxenia.com #8 | Winona, menopausetx.com, Empowered Women's Telehealth, Holos, findmyhrt |
+| direct primary care Texas virtual membership price | Yes: Primary Care #5, Virtual Care Texas #8 | DirectMD (tabflows, DPC Frontier), Euphora, Texas DPC, Empathy Primary Care |
+| mold toxicity doctor Texas virtual mycotoxin | Yes: mold recovery article #2, Mold Detox #3 | Forum Health #1, Epic Health, Dr. Julia Ward |
+| peptide therapy Austin TX BPC-157 virtual | Yes: Peptide Therapy #3 | BEAUX MedSpa, Lone Star Peptide Clinic, omnirx, perxpeptides |
+| functional medicine lab results analysis online GI-MAP DUTCH Texas | Yes: Lab Testing #4 (not the new Lab Analysis page) | Lab Sage, functionalmedfinder, Trinity Oak, Botanical Health |
+| functional lab testing GI-MAP DUTCH price Texas | No | DHA Lab, functionalmedfinder, small practices |
+| GLP-1 telehealth Texas semaglutide tirzepatide price per week | No | Pallas Health, Get Well Clinic, gentle.health, telehealthally, weightlossrankings |
+| integrative psychiatry Texas telehealth non-stimulant ADHD | No | Telepsych Health, Lucent, Copewell, Tribe Well, CIP Clinic, Willow & Stone |
+| online urgent care Texas cash pay without insurance | No | Doctor On Demand, EZ Care Direct (5 results), Lone Star Family Care, Medazon |
+| online prescription refill Texas without insurance $39 | No | Vyta, 1833dfwmeds, GoodRx Care, MDAnywhere |
+| online doctor's note for work Texas | No | Doctor On Demand, teledirectmd ($39), usmedicalnotes, copergrine guide |
+| yourfunctionalmednp.com online urgent care lab analysis | Home, old /faq, Primary Care, Lab Testing, Virtual Care, Store | new pages not shown yet |
+
+Takeaways:
+- Steady: 6 of 12 patient queries show the site, same pages and positions as last week.
+- The two new pages (Online Urgent Care, Lab Analysis, published 12-26/27) aren't in this search index yet, even for a domain search. Worth requesting indexing for both in Google Search Console (URL Inspection > Request indexing).
+- Urgent care, refill and doctor's-note queries are owned by national telehealth brands and price-led guide sites (EZ Care Direct has 5 results for one query). The $59/$39 prices are competitive; getting the page indexed is the first step.
+
 ## 2026-12-25
 
 ### Technical audit
@@ -11,6 +60,7 @@ Weekly log kept by the scheduled SEO agent. Newest run first.
 - Internal linking: only the Flexner report post is still linked from the blog index alone (no natural wording to link from).
 - The 11 FAQ answers from the 12-04/12-11/12-18 drafts are live and in FAQ schema. The pellet FAQ draft was (rightly) not published after pellet mentions were removed site-wide.
 - **Inconsistency to report (not changed):** the post "Bioidentical Hormone Replacement Therapy (BHRT) in Women" still says testosterone "is commonly administered as a cream, sublingual troche, or pellet therapy" — the only pellet mention left on the site.
+  - Xenka, 2026-12-26: leave it. The blog is educational and pellets are one way testosterone can be given; she just doesn't offer them. Not an inconsistency, so don't flag it again.
 
 ### AI visibility
 - llms.txt and schema match every service, price and app. Two gaps in llms.txt: it didn't list which peptides are offered (the peptide page does, and patients search by peptide name, e.g. "BPC-157 Austin"), and it didn't list Xenia's directory profiles that were added to schema sameAs last week. Both fixed below.
@@ -47,6 +97,7 @@ Takeaways:
 - Not showing: GLP-1 (owned by telehealth-only sellers and review sites), integrative psychiatry/ADHD, and lab-test pricing (the lab page has prices but ranks below guide sites).
 - **balancedbyxenia.com** ("Balanced by Xenia", Xenia Kempf, same Austin address, BHRT at $250/$175) ranks for the BHRT query but does not link to yourfunctionalmednp.com. If it is Xenka's own site, a link between the two sites (and adding it to schema sameAs) would help both; needs her decision.
 - Old /hormone-balancing-in-functional-medicine address still appears; it redirects correctly.
+- Follow-up 2026-12-26: Xenka confirmed balancedbyxenia.com is hers. Published to main: a link to it under the Menopause/BHRT pricing ("My hormone clinic also has its own site: Balanced by Xenia"), plus schema sameAs and llms.txt. The link back from balancedbyxenia.com is in a different repo, so it still needs adding there.
 
 ## 2026-12-18
 
